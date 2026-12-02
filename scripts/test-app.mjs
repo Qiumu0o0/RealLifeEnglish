@@ -5,7 +5,7 @@ const bundle=fs.readFileSync(new URL('../data/app/catalog.js',import.meta.url),'
 const code=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 function boot(saved=null,native=false,legacy=false,controlled=null,cloud=false){
   const nodes={};let stored=saved?JSON.stringify(saved):null;
-  const element=()=>({textContent:'',value:'',children:[],dataset:{},classList:{toggle(){}},setAttribute(name,value){this[name]=value;},getAttribute(name){return this[name];},removeAttribute(name){delete this[name];},replaceChildren:legacy?undefined:function(){this.children=[];this.textContent='';},append(child){this.children.push(child);this.textContent+=child.textContent||'';}});
+  const element=()=>{let text='';return {get textContent(){return text+this.children.map(child=>child.textContent||'').join('');},set textContent(value){text=String(value);this.children=[];},value:'',children:[],dataset:{},classList:{toggle(){}},setAttribute(name,value){this[name]=value;},getAttribute(name){return this[name];},removeAttribute(name){delete this[name];},replaceChildren:legacy?undefined:function(){this.textContent='';},append(child){this.children.push(child);}};};
   const get=id=>nodes[id]||(nodes[id]=element());
   const window=native?{AndroidApp:{checkUpdates(){},installSpeechData(){this.installerOpened=true;},refreshSpeechData(){this.refreshed=true;},speechEngines(){return JSON.stringify([{name:'engine.one',label:'Test Engine'}]);},activeSpeechEngine(){return 'engine.one';},switchSpeechEngine(name){this.selectedEngine=name;},englishVoices(){return JSON.stringify([{name:'GB Voice',locale:'en-GB',network:false}]);},speechLocale(){return 'ok|en-GB|GB Voice';},speak(text){this.lastSpoken=text;return 'ok|en-GB|GB Voice';}}}:{};
   const stores=new Map(saved?[['real-life-english-fruit-v1',stored]]:[]);
@@ -122,3 +122,34 @@ sync.merge([{...local,state:'again',changed_at:local.changed_at+1}]);assert.equa
 scoped.get('reset').onclick();assert(sync.records().every(row=>row.state==='unlearned'));
 sync.scope(null);assert.equal(scoped.context.test.deck.length,fruitCount-1);
 console.log('Account-local persistence, explicit guest import, newer-change merge and synchronized reset markers: OK');
+
+const apple=catalog.categories.find(c=>c.id==='fruit-vegetables').words.find(w=>w.english==='Apples');
+const appleKey='apples::'+apple.chinese;
+const search=boot({category:'meat-seafood',mode:'review',marks:{[appleKey]:'known'},markTimes:{[appleKey]:123}});
+const runSearch=query=>{search.get('search').value=query;search.get('search').oninput();return search.get('list').children.filter(row=>row.children.length).map(row=>row.children[0]);};
+let results=runSearch('  APPLE  ');
+assert(results[0].textContent.startsWith('Apples →'));
+assert(results.some(row=>/apple/i.test(row.textContent)&&!row.textContent.startsWith('Apples →')));
+assert(results[0].textContent.includes('已掌握'));
+assert(search.get('search-summary').textContent.includes('全部分类'));
+let openedStudy=false;search.get('tab-study').onclick=()=>{openedStudy=true;};
+results[0].onclick();
+assert(openedStudy);assert.equal(search.get('word').textContent,'Apples');
+assert.equal(search.get('category').value,'fruit-vegetables');
+assert.equal(search.stored.mode,'all');assert.equal(search.stored.marks[appleKey],'known');
+assert.equal(search.stored.markTimes[appleKey],123);
+assert(search.get('position').textContent.includes('查看已掌握'));
+assert.equal(search.get('card-picture').children[0].children[0].src,catalog.images[apple.imageId].file);
+search.get('card').onclick();assert.equal(search.get('word').textContent,apple.chinese);
+search.get('all').onclick();assert(!search.context.test.deck.some(card=>card.key===appleKey));
+results=runSearch('苹果');assert(results.some(row=>row.textContent.startsWith('Apples →')));
+runSearch('no-such-word-123');assert.equal(search.get('list').textContent,'没有符合条件的词条。');
+results=runSearch('potato chips');
+const frozenChips=results.find(row=>row.textContent.startsWith('Potato Chips → 薯条'));
+assert(frozenChips);frozenChips.onclick();assert.equal(search.get('category').value,'frozen');
+search.get('card').onclick();assert.equal(search.get('word').textContent,'薯条');
+search.get('vocabulary-search').value='apple';search.context.window.refreshVocabularyList();
+const appleButton=search.get('vocabulary-groups').children[0].children[1].children[0].children.at(-1);
+assert.equal(appleButton.children[0].textContent,'Apples');appleButton.onclick();assert.equal(search.get('word').textContent,'Apples');
+search.get('again').onclick();assert.equal(search.stored.marks[appleKey],'again');
+console.log('Global bilingual search, exact Apple ranking, mastered previews, result navigation and distinct-meaning cards: OK');

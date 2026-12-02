@@ -10,4 +10,6 @@
 
 全部 821 条词库记录现已配图，学习卡片与词表均可查看；相近词组可共享素材，共使用 629 张图片。图片是词义参考，不表示具体商品的品牌、配方或规格；少量词组采用已标注的容器示意图或情境图。全词库的[图片来源与署名](images/VOCABULARY-CREDITS.md)及[逐词图片映射](data/app/word-images.json)分别记录各自许可和对应关系。素材主要来自 Commons，容器示意图使用 Twemoji（CC BY 4.0）；GFDL 1.2 图片随附[许可证全文](images/licenses/GFDL-1.2.txt)。图片许可独立于应用代码，其他权利限制以原图页面为准。
 
+学习页底部输入关键词后会搜索全部分类，包含已掌握词；例如 `apple` 会优先显示 `Apples`，并列出苹果汁等相关词组。支持英文、中文和已有的单复数别名匹配。点击搜索结果或词表中的词条可进入对应词卡，查看已掌握词时保留原有掌握状态。
+
 运行 `python scripts/verify-vocabulary-images.py` 检查全部词条覆盖率、许可、署名及图片校验值，再运行 `node scripts/build-catalog.mjs` 生成页面词库。Android 打包会包含本地图片，支持离线显示。联网采集脚本为 `scripts/collect-vocabulary-images.py`；候选图必须先进行内容与许可核对，将最终选择记录到 `data/app/image-review.json`，才能通过 `publish` 阶段生成映射。现有图片已保存在仓库，无需重新联网采集即可构建。

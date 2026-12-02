@@ -77,8 +77,33 @@ try {
   const dictionary=await evaluate('({hidden:document.getElementById("dictionary-overlay").hidden,word:document.getElementById("dictionary-word").textContent,phonetic:document.getElementById("dictionary-phonetic").textContent,meaning:document.getElementById("dictionary-meaning").textContent,speak:document.getElementById("dictionary-speak").getBoundingClientRect().height})');
   if(dictionary.hidden||!dictionary.word||!dictionary.phonetic||!dictionary.meaning||!dictionary.speak)throw Error('Word dictionary failed');
   await evaluate('document.getElementById("dictionary-close").click()');
-  await evaluate('document.dispatchEvent(new KeyboardEvent("keydown",{key:"2",bubbles:true}));document.getElementById("tab-study").click()');
+  await evaluate('document.getElementById("tab-profile").click();document.body.dispatchEvent(new KeyboardEvent("keydown",{key:"2",bubbles:true}));document.getElementById("tab-study").click()');
   if(await evaluate('document.getElementById("word").textContent')!==second.word)throw Error('Profile shortcut changed study card');
+  await evaluate(`
+    document.getElementById('category').value='fruit-vegetables';document.getElementById('category').onchange();
+    document.getElementById('search').value='apple';document.getElementById('search').oninput();
+    document.querySelector('#list button').click();document.getElementById('remember').click();
+    document.getElementById('category').value='meat-seafood';document.getElementById('category').onchange();
+    document.getElementById('review').click();
+    document.getElementById('search').value='  APPLE  ';document.getElementById('search').oninput();
+    document.getElementById('search').parentElement.open=true;document.getElementById('search').scrollIntoView();
+  `);
+  const searchResults=await evaluate(`({first:document.querySelector('#list button').textContent,count:document.querySelectorAll('#list button').length,summary:document.getElementById('search-summary').textContent,width:innerWidth,scroll:document.documentElement.scrollWidth})`);
+  if(!searchResults.first.startsWith('Apples →')||!searchResults.first.includes('已掌握')||searchResults.count<2||!searchResults.summary.includes('全部分类')||searchResults.scroll>searchResults.width)throw Error('Global search omitted/ranked the core Apple incorrectly: '+JSON.stringify(searchResults));
+  const searchShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},sessionId);
+  await fs.writeFile(path.join(output,'search-smoke.png'),Buffer.from(searchShot.data,'base64'));
+  await send('Page.bringToFront',{},sessionId);
+  await evaluate(`document.querySelector('#list button').focus();if(document.activeElement!==document.querySelector('#list button'))throw Error('Search result did not receive keyboard focus: '+document.activeElement.outerHTML.slice(0,300))`);
+  await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,text:'\r',unmodifiedText:'\r'},sessionId);
+  await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13},sessionId);
+  const searchedCard=await evaluate(`({word:document.getElementById('word').textContent,category:document.getElementById('category').value,position:document.getElementById('position').textContent,focused:document.activeElement.id,marks:JSON.parse(localStorage.getItem('real-life-english-fruit-v1')).marks,image:document.querySelector('#card-picture img')?.getAttribute('src')})`);
+  const appleRecord=await evaluate(`window.APP_CATALOG.categories.find(c=>c.id==='fruit-vegetables').words.find(w=>w.english==='Apples')`);
+  if(searchedCard.word!=='Apples'||searchedCard.category!=='fruit-vegetables'||!searchedCard.position.includes('已掌握')||searchedCard.focused!=='card'||searchedCard.marks['apples::'+appleRecord.chinese]!=='known')throw Error('Search card navigation changed learning state: '+JSON.stringify(searchedCard));
+  await evaluate(`document.getElementById('tab-words').click();document.getElementById('vocabulary-search').value='苹果';document.getElementById('vocabulary-search').oninput();document.querySelector('.vocabulary-open').click()`);
+  if(await evaluate(`document.getElementById('study-panel').hidden||document.getElementById('word').textContent!=='Apples'`))throw Error('Vocabulary search result did not open the study card');
+  await evaluate(`document.getElementById('tab-words').click();document.querySelector('.vocabulary-row img').click()`);
+  if(await evaluate(`document.getElementById('study-panel').hidden||document.getElementById('word').textContent!=='Apples'`))throw Error('Vocabulary thumbnail did not open the study card');
+  console.log('Global Apple search and keyboard/tap navigation:',JSON.stringify({searchResults,searchedCard}));
   console.log('Real mobile browser:',JSON.stringify({first,second,profile,vocabulary,dictionary}));
   await send('Browser.close');
 } finally {if(socket)socket.close();browser.kill();}

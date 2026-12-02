@@ -148,16 +148,16 @@ function persist() {
   try { localStorage.setItem(storageKey,JSON.stringify({schemaVersion:3,marks,markTimes,category:selected,mode,customVocabulary})); }
   catch { $("status").textContent="浏览器无法保存记录；本次仍可学习。"; }
 }
-function buildDeck() {
-  deck=currentCards().filter(c=>marks[c.key]!=="known"&&(mode==="all"||marks[c.key]==="again"));
-  index=0;flipped=false;render();renderList();
+function buildDeck(focusKey) {
+  deck=currentCards().filter(c=>c.key===focusKey||(marks[c.key]!=="known"&&(mode==="all"||marks[c.key]==="again")));
+  index=Math.max(0,deck.findIndex(c=>c.key===focusKey));flipped=false;render();renderList();
 }
 function render() {
   const current=currentCards(),mastered=current.filter(c=>marks[c.key]==="known").length,c=deck[index];
   $("count").textContent=current.length+" 个核心词";$("known").textContent="已掌握 "+mastered+" / "+current.length;
   $("progress").max=current.length||1;$("progress").value=mastered;
   $("all").classList.toggle("primary",mode==="all");$("review").classList.toggle("primary",mode==="review");
-  $("position").textContent=c?(mode==="review"?"待记复习":"学习未掌握")+" · "+(index+1)+" / "+deck.length:"当前没有待学词卡";
+  $("position").textContent=c?(marks[c.key]==="known"?"查看已掌握词卡":mode==="review"?"待记复习":"学习未掌握")+" · "+(index+1)+" / "+deck.length:"当前没有待学词卡";
   $("label").textContent=flipped?"中文释义":"ENGLISH";
   renderCardWord(c);
   const picture=$("card-picture");picture.textContent="";
@@ -180,28 +180,52 @@ function mark(value) {
   else if(index<deck.length-1)index++;
   flipped=false;persist();render();renderList();if(!$("words-panel").hidden)renderVocabularyList();
 }
+function searchRank(card,query) {
+  const english=card.english.toLowerCase(),chinese=card.chinese.toLowerCase();
+  if(normalize(english)===normalize(query)||chinese===query)return 0;
+  if(english.startsWith(query)||chinese.startsWith(query))return 1;
+  return (english+" "+chinese).includes(query)?2:-1;
+}
+function searchCards(items,query) {
+  if(!query)return items;
+  return items.map((card,order)=>({card,order,rank:searchRank(card,query)}))
+    .filter(item=>item.rank>=0).sort((a,b)=>a.rank-b.rank||a.order-b.order).map(item=>item.card);
+}
+function openWordCard(card) {
+  selected=card.category;mode="all";$("category").value=selected;
+  buildDeck(card.key);persist();
+  if(typeof $("tab-study").onclick==="function")$("tab-study").onclick();
+  $("status").textContent="已打开 "+card.english+"。";
+  if(typeof $("card").focus==="function")$("card").focus({preventScroll:true});
+  if(typeof $("card").scrollIntoView==="function")$("card").scrollIntoView({block:"center"});
+}
 function renderList() {
-  const q=$("search").value.trim().toLowerCase();$("list").textContent="";
-  for(const c of currentCards().filter(c=>marks[c.key]!=="known"&&(c.english+" "+c.chinese).toLowerCase().includes(q))) {
-    const li=document.createElement("li");li.textContent=c.english+" → "+c.chinese;
-    if(selected==="all-categories"){const detail=document.createElement("small");detail.textContent=c.categoryLabel;li.append(detail);}
-    $("list").append(li);
+  const q=$("search").value.trim().toLowerCase(),list=$("list");list.textContent="";
+  const results=searchCards(q?deduplicate(cards):currentCards(),q);
+  $("search-summary").textContent=(q?"全部分类":"当前分类")+" · "+results.length+" 个词条（含已掌握），点击查看词卡。";
+  for(const c of results) {
+    const li=document.createElement("li"),button=document.createElement("button"),detail=document.createElement("small");
+    button.type="button";button.className="search-result";button.textContent=c.english+" → "+c.chinese;
+    detail.textContent=c.categoryLabel+(marks[c.key]==="known"?" · 已掌握":" · 未掌握");button.append(detail);
+    button.onclick=()=>openWordCard(c);li.append(button);list.append(li);
   }
+  if(!results.length){const empty=document.createElement("li");empty.textContent="没有符合条件的词条。";list.append(empty);}
 }
 function renderVocabularyList(){
   const q=$("vocabulary-search").value.trim().toLowerCase(),groups=$("vocabulary-groups");groups.textContent="";
   let shown=0;
   for(const category of categories){
-    const words=deduplicate(cards.filter(card=>card.category===category.id)).filter(card=>{
+    const words=searchCards(deduplicate(cards.filter(card=>card.category===category.id)).filter(card=>{
       const known=marks[card.key]==="known";
-      return (vocabularyFilter==="all"||(vocabularyFilter==="known"?known:!known))&&(card.english+" "+card.chinese).toLowerCase().includes(q);
-    });
+      return vocabularyFilter==="all"||(vocabularyFilter==="known"?known:!known);
+    }),q);
     if(!words.length)continue;shown+=words.length;
     const group=document.createElement("details"),summary=document.createElement("summary"),list=document.createElement("ul");
     group.className="category-group";group.open=!!q;summary.textContent=category.label+" · "+words.length;group.append(summary);
     for(const card of words){
-      const row=document.createElement("li"),text=document.createElement("div"),english=document.createElement("span"),chinese=document.createElement("span");
-      row.className="vocabulary-row";text.className="vocabulary-text";english.textContent=card.english;chinese.textContent=card.chinese+(marks[card.key]==="known"?" · 已学":" · 未学");
+      const row=document.createElement("li"),text=document.createElement("button"),english=document.createElement("span"),chinese=document.createElement("span");
+      row.className="vocabulary-row";text.type="button";text.className="vocabulary-text vocabulary-open";text.onclick=()=>openWordCard(card);english.textContent=card.english;chinese.textContent=card.chinese+(marks[card.key]==="known"?" · 已学":" · 未学");
+      row.onclick=event=>{if(!event.target.closest("button,a,.word-picture details"))openWordCard(card);};
       const figure=createWordImage(card,true);if(figure)row.append(figure);
       text.append(english);text.append(chinese);row.append(text);list.append(row);
     }
