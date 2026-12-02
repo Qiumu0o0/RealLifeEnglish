@@ -45,6 +45,10 @@ public class MainActivity extends Activity {
         webView.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
+                // data: images also pass through this callback; let WebView decode them.
+                if (NetworkPolicy.allowsEmbeddedImage(uri.toString(), request.isForMainFrame())) {
+                    return null;
+                }
                 String path = uri.getPath();
                 // Returning null lets WebView perform the HTTPS request (including CORS).
                 // Never allow remote documents to navigate into this bridge-enabled WebView.

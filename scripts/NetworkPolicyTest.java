@@ -3,6 +3,13 @@ package com.qiumu.reallifeenglish;
 public class NetworkPolicyTest {
     private static void check(boolean value) { if (!value) throw new AssertionError(); }
     public static void main(String[] args) {
+        check(NetworkPolicy.allowsEmbeddedImage("data:image/jpeg;base64,/9j/", false));
+        check(NetworkPolicy.allowsEmbeddedImage("data:image/png;base64,iVBORw0KGgo=", false));
+        check(!NetworkPolicy.allowsEmbeddedImage("data:image/jpeg;base64,/9j/", true));
+        check(!NetworkPolicy.allowsEmbeddedImage("data:text/html;base64,PHNjcmlwdD4=", false));
+        check(!NetworkPolicy.allowsEmbeddedImage("data:image/svg+xml;base64,PHN2Zz4=", false));
+        check(!NetworkPolicy.allowsEmbeddedImage("https://example.com/image.jpg", false));
+        check(!NetworkPolicy.allowsEmbeddedImage(null, false));
         check(NetworkPolicy.allowsBundledImage("images/apples.jpg"));
         check(NetworkPolicy.allowsBundledImage("images/vocabulary/b3dc5afe79f7c887e454.jpg"));
         check(NetworkPolicy.allowsBundledImage("images/vocabulary/twemoji-lotion-bottle.png"));

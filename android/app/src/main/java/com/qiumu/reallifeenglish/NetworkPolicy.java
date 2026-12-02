@@ -2,6 +2,10 @@ package com.qiumu.reallifeenglish;
 
 /** Narrow exception for this project's authentication and progress APIs. */
 final class NetworkPolicy {
+    static boolean allowsEmbeddedImage(String url, boolean mainFrame) {
+        return !mainFrame && url != null && (url.startsWith("data:image/jpeg;base64,")
+                || url.startsWith("data:image/png;base64,"));
+    }
     static boolean allowsBundledImage(String path) {
         return path != null && (path.matches("images/(?:vocabulary/)?[a-z0-9-]+\\.(?:jpg|png)")
                 || path.matches("data/[a-z0-9-]+/images/[a-z0-9-]+\\.jpg"));
