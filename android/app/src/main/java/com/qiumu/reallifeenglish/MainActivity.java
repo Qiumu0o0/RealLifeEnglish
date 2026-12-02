@@ -56,7 +56,7 @@ public class MainActivity extends Activity {
                 }
                 String asset = path.substring(8);
                 String mime = asset.endsWith(".jpg") ? "image/jpeg" : asset.endsWith(".png") ? "image/png" : asset.endsWith(".js") ? "application/javascript" : asset.endsWith(".json") ? "application/json" : "text/html";
-                try { return new WebResourceResponse(mime, "UTF-8", getAssets().open(asset)); }
+                try { return new WebResourceResponse(mime, mime.startsWith("image/") ? null : "UTF-8", getAssets().open(asset)); }
                 catch (IOException error) { return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found", null, new ByteArrayInputStream(new byte[0])); }
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {

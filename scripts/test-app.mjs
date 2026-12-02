@@ -153,3 +153,21 @@ const appleButton=search.get('vocabulary-groups').children[0].children[1].childr
 assert.equal(appleButton.children[0].textContent,'Apples');appleButton.onclick();assert.equal(search.get('word').textContent,'Apples');
 search.get('again').onclick();assert.equal(search.stored.marks[appleKey],'again');
 console.log('Global bilingual search, exact Apple ranking, mastered previews, result navigation and distinct-meaning cards: OK');
+
+const nativeImages=boot(null,true),imageCalls=[];
+nativeImages.context.window.AndroidApp.getImageData=path=>{imageCalls.push(path);return 'data:image/jpeg;base64,TEST';};
+nativeImages.choose('meat-seafood');
+let nativeFigure=nativeImages.get('card-picture').children[0];
+assert.equal(nativeFigure.children[0].src,'data:image/jpeg;base64,TEST');
+assert.equal(imageCalls.length,1);
+nativeFigure.children[0].onerror();
+assert(nativeFigure.children[0].hidden);assert.equal(imageCalls.length,1);
+assert(nativeFigure.children[1].textContent.includes('署名'));
+nativeImages.context.window.refreshVocabularyList();
+const thumbnail=nativeImages.get('vocabulary-groups').children[0].children[1].children[0].children[0].children[0];
+assert(thumbnail.src.startsWith('images/'));thumbnail.onerror();
+assert.equal(thumbnail.src,'data:image/jpeg;base64,TEST');thumbnail.onload();assert.equal(thumbnail.hidden,false);
+nativeImages.context.window.AndroidApp.getImageData=()=>{throw Error('Bridge unavailable');};
+nativeImages.choose('meat-seafood');nativeFigure=nativeImages.get('card-picture').children[0];
+assert(nativeFigure.children[0].src.startsWith('images/'));
+console.log('Native image loading, thumbnail fallback, bounded retries and preserved attribution: OK');

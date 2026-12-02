@@ -104,6 +104,16 @@ try {
   await evaluate(`document.getElementById('tab-words').click();document.querySelector('.vocabulary-row img').click()`);
   if(await evaluate(`document.getElementById('study-panel').hidden||document.getElementById('word').textContent!=='Apples'`))throw Error('Vocabulary thumbnail did not open the study card');
   console.log('Global Apple search and keyboard/tap navigation:',JSON.stringify({searchResults,searchedCard}));
+  const ribsPath='images/vocabulary/b3dc5afe79f7c887e454.jpg';
+  const ribsData='data:image/jpeg;base64,'+(await fs.readFile(path.join(root,ribsPath))).toString('base64');
+  await evaluate(`window.AndroidApp=window.AndroidApp||{};window.AndroidApp.getImageData=path=>path===${JSON.stringify(ribsPath)}?${JSON.stringify(ribsData)}:'';
+    document.getElementById('search').value='ribs';document.getElementById('search').oninput();document.querySelector('#list button').click();`);
+  await evaluate(`document.querySelector('#card-picture img').decode()`);
+  const nativeRibs=await evaluate(`({word:document.getElementById('word').textContent,native:document.querySelector('#card-picture img').src.startsWith('data:image/jpeg;base64,'),width:document.querySelector('#card-picture img').naturalWidth})`);
+  if(nativeRibs.word!=='Ribs'||!nativeRibs.native||nativeRibs.width!==500)throw Error('Native Ribs image failed: '+JSON.stringify(nativeRibs));
+  await evaluate(`document.getElementById('tab-words').click();document.getElementById('vocabulary-search').value='ribs';document.getElementById('vocabulary-search').oninput();var thumb=document.querySelector('.vocabulary-row img');thumb.src='missing-ribs-image.jpg';`);
+  await evaluate(`new Promise((resolve,reject)=>{const end=Date.now()+5000;const timer=setInterval(()=>{const img=document.querySelector('.vocabulary-row img');if(img.src.startsWith('data:')&&img.complete&&img.naturalWidth){clearInterval(timer);resolve(true);}else if(Date.now()>end){clearInterval(timer);reject(Error('Ribs thumbnail fallback failed'));}},25);})`);
+  console.log('Ribs native image and failed-URL thumbnail recovery:',JSON.stringify(nativeRibs));
   console.log('Real mobile browser:',JSON.stringify({first,second,profile,vocabulary,dictionary}));
   await send('Browser.close');
 } finally {if(socket)socket.close();browser.kill();}

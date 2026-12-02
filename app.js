@@ -120,9 +120,23 @@ function createWordImage(card,compact){
   if(!source)return null;
   const figure=document.createElement("figure"),image=document.createElement("img"),credits=document.createElement("details"),summary=document.createElement("summary"),caption=document.createElement("p");
   figure.className=compact?"word-picture compact-picture":"word-picture";
-  image.src=source.file;image.alt=card.english+" 的参考图片："+source.title.replace(/^File:/,"");
+  image.alt=card.english+" 的参考图片："+source.title.replace(/^File:/,"");
   image.loading=compact?"lazy":"eager";image.decoding="async";
-  image.onerror=()=>{image.hidden=true;caption.textContent="图片暂不可用。";};
+  const imageStatus=document.createElement("p");imageStatus.className="picture-note";imageStatus.hidden=true;
+  let triedNative=false;
+  function nativeImage(){
+    if(triedNative||!window.AndroidApp||typeof window.AndroidApp.getImageData!=="function")return "";
+    triedNative=true;
+    try {const data=window.AndroidApp.getImageData(source.file);return /^data:image\/(jpeg|png);base64,/.test(data)?data:"";}catch(_){return "";}
+  }
+  image.onload=()=>{image.hidden=false;imageStatus.hidden=true;};
+  image.onerror=()=>{
+    const data=nativeImage();
+    if(data){image.src=data;return;}
+    image.hidden=true;imageStatus.hidden=false;imageStatus.textContent="图片暂不可用，请重新打开词卡重试。";
+  };
+  // The native reader avoids WebView-specific failures of intercepted asset URLs.
+  image.src=(!compact&&nativeImage())||source.file;
   summary.textContent=compact?"来源与许可":"图片来源与许可";credits.append(summary);
   caption.textContent="参考图："+source.title.replace(/^File:/,"")+"。署名："+(source.attribution||source.author)+"。";
   const origin=document.createElement("a"),license=document.createElement("a"),changes=document.createElement("p");
@@ -132,7 +146,7 @@ function createWordImage(card,compact){
   changes.textContent=source.changes;
   credits.append(caption);credits.append(origin);credits.append(document.createTextNode(" · "));credits.append(license);credits.append(changes);
   credits.onclick=event=>event.stopPropagation();credits.onkeydown=event=>event.stopPropagation();
-  figure.append(image);figure.append(credits);
+  figure.append(image);figure.append(credits);figure.append(imageStatus);
   if(source.display_note){const note=document.createElement("figcaption");note.className="picture-note";note.textContent=source.display_note;figure.append(note);}
   if(source.license==="GFDL 1.2"){
     const notice=document.createElement("p"),link=document.createElement("a");notice.className="picture-note";notice.textContent=source.author+" · ";

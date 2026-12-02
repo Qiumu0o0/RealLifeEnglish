@@ -99,7 +99,7 @@ public class AppBridge {
     }
     public void shutdown(){if(textToSpeech!=null)textToSpeech.shutdown();}
     @JavascriptInterface public synchronized String getImageData(String path) {
-        if(path==null || !path.matches("data/[a-z0-9-]+/images/[a-z0-9-]+\\.jpg")) return "";
+        if(!NetworkPolicy.allowsBundledImage(path)) return "";
         if(imageCache.containsKey(path)) return imageCache.get(path);
         try(InputStream input=activity.getAssets().open(path)) {
             ByteArrayOutputStream output=new ByteArrayOutputStream();byte[] buffer=new byte[8192];int count;

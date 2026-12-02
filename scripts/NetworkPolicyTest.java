@@ -3,6 +3,13 @@ package com.qiumu.reallifeenglish;
 public class NetworkPolicyTest {
     private static void check(boolean value) { if (!value) throw new AssertionError(); }
     public static void main(String[] args) {
+        check(NetworkPolicy.allowsBundledImage("images/apples.jpg"));
+        check(NetworkPolicy.allowsBundledImage("images/vocabulary/b3dc5afe79f7c887e454.jpg"));
+        check(NetworkPolicy.allowsBundledImage("images/vocabulary/twemoji-lotion-bottle.png"));
+        check(!NetworkPolicy.allowsBundledImage("images/../index.html"));
+        check(!NetworkPolicy.allowsBundledImage("/images/apples.jpg"));
+        check(!NetworkPolicy.allowsBundledImage("https://example.com/images/apple.jpg"));
+        check(!NetworkPolicy.allowsBundledImage(null));
         String host = "zlcgkmjlswfkfjzlbknk.supabase.co";
         check(NetworkPolicy.allowsCloud("https", host, -1, "/auth/v1/token"));
         check(NetworkPolicy.allowsCloud("https", host, 443, "/rest/v1/rpc/sync_progress"));
