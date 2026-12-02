@@ -7,8 +7,12 @@ $projectDir = Split-Path -Parent $PSScriptRoot
 $assetsDir = Join-Path $PSScriptRoot ('app\build\web-assets-' + [guid]::NewGuid().ToString('N'))
 & node (Join-Path $projectDir 'scripts\build-catalog.mjs')
 if ($LASTEXITCODE -ne 0) { throw 'Catalog build failed' }
+& python (Join-Path $projectDir 'scripts\build-embedded-images.py')
+if ($LASTEXITCODE -ne 0) { throw 'Embedded image build failed' }
 New-Item -ItemType Directory -Path $assetsDir -Force | Out-Null
 $html = [IO.File]::ReadAllText((Join-Path $projectDir 'index.html'))
+$imageScript = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'app\build\embedded-images.js'))
+$html = $html.Replace('</head>', ('<script>' + $imageScript + '</script></head>'))
 foreach ($scriptPath in @('bootstrap.js','data/app/catalog.js','cloud.js','app.js')) {
     $scriptText = [IO.File]::ReadAllText((Join-Path $projectDir $scriptPath))
     $tagPattern = '<script src="' + [regex]::Escape($scriptPath) + '(?:\?[^"\s]*)?"></script>'
@@ -21,7 +25,13 @@ foreach ($scriptPath in @('bootstrap.js','data/app/catalog.js','cloud.js','app.j
 $assetData = Join-Path $assetsDir 'data'
 New-Item -ItemType Directory -Path $assetData -Force | Out-Null
 Copy-Item -LiteralPath (Join-Path $projectDir 'data\app\catalog.js') -Destination (Join-Path $assetData 'catalog.js')
-Copy-Item -LiteralPath (Join-Path $projectDir 'images') -Destination (Join-Path $assetsDir 'images') -Recurse
+# Picture bytes are already embedded above; retain their attribution and license files.
+$assetImages = Join-Path $assetsDir 'images'
+New-Item -ItemType Directory -Path $assetImages -Force | Out-Null
+Copy-Item -LiteralPath (Join-Path $projectDir 'images\licenses') -Destination (Join-Path $assetImages 'licenses') -Recurse
+foreach ($creditFile in @('CREDITS.md','VOCABULARY-CREDITS.md','sources.json')) {
+    Copy-Item -LiteralPath (Join-Path $projectDir ('images\' + $creditFile)) -Destination $assetImages
+}
 $toolsDir = Join-Path $SdkPath "build-tools\$BuildToolsVersion"
 $platformJar = Join-Path $SdkPath 'platforms\android-35\android.jar'
 $buildDir = Join-Path $PSScriptRoot 'app\build\manual'

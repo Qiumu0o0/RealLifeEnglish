@@ -28,6 +28,12 @@ try {
   const {targetId}=await send('Target.createTarget',{url:'about:blank'});
   const {sessionId}=await send('Target.attachToTarget',{targetId,flatten:true});
   await send('Page.enable',{},sessionId);
+  if(process.argv.includes('--apk')){
+    await send('Network.enable',{},sessionId);
+    await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0},sessionId);
+    await send('Network.setBlockedURLs',{urls:['*images/*']},sessionId);
+    await send('Page.addScriptToEvaluateOnNewDocument',{source:'window.AndroidApp={getImageData:function(){throw Error("Native image bridge disabled for offline test");}};'},sessionId);
+  }
   if(process.env.LEGACY_WEBVIEW){
     await send('Page.addScriptToEvaluateOnNewDocument',{source:'Array.prototype.flatMap=undefined;Element.prototype.replaceChildren=undefined;'},sessionId);
   }
@@ -96,7 +102,7 @@ try {
   await evaluate(`document.querySelector('#list button').focus();if(document.activeElement!==document.querySelector('#list button'))throw Error('Search result did not receive keyboard focus: '+document.activeElement.outerHTML.slice(0,300))`);
   await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,text:'\r',unmodifiedText:'\r'},sessionId);
   await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13},sessionId);
-  const searchedCard=await evaluate(`({word:document.getElementById('word').textContent,category:document.getElementById('category').value,position:document.getElementById('position').textContent,focused:document.activeElement.id,marks:JSON.parse(localStorage.getItem('real-life-english-fruit-v1')).marks,image:document.querySelector('#card-picture img')?.getAttribute('src')})`);
+  const searchedCard=await evaluate(`({word:document.getElementById('word').textContent,category:document.getElementById('category').value,position:document.getElementById('position').textContent,focused:document.activeElement.id,marks:JSON.parse(localStorage.getItem('real-life-english-fruit-v1')).marks,image:document.querySelector('#card-picture img')?.getAttribute('src').slice(0,50)})`);
   const appleRecord=await evaluate(`window.APP_CATALOG.categories.find(c=>c.id==='fruit-vegetables').words.find(w=>w.english==='Apples')`);
   if(searchedCard.word!=='Apples'||searchedCard.category!=='fruit-vegetables'||!searchedCard.position.includes('已掌握')||searchedCard.focused!=='card'||searchedCard.marks['apples::'+appleRecord.chinese]!=='known')throw Error('Search card navigation changed learning state: '+JSON.stringify(searchedCard));
   await evaluate(`document.getElementById('tab-words').click();document.getElementById('vocabulary-search').value='苹果';document.getElementById('vocabulary-search').oninput();document.querySelector('.vocabulary-open').click()`);
@@ -104,16 +110,18 @@ try {
   await evaluate(`document.getElementById('tab-words').click();document.querySelector('.vocabulary-row img').click()`);
   if(await evaluate(`document.getElementById('study-panel').hidden||document.getElementById('word').textContent!=='Apples'`))throw Error('Vocabulary thumbnail did not open the study card');
   console.log('Global Apple search and keyboard/tap navigation:',JSON.stringify({searchResults,searchedCard}));
-  const ribsPath='images/vocabulary/b3dc5afe79f7c887e454.jpg';
-  const ribsData='data:image/jpeg;base64,'+(await fs.readFile(path.join(root,ribsPath))).toString('base64');
-  await evaluate(`window.AndroidApp=window.AndroidApp||{};window.AndroidApp.getImageData=path=>path===${JSON.stringify(ribsPath)}?${JSON.stringify(ribsData)}:'';
-    document.getElementById('search').value='ribs';document.getElementById('search').oninput();document.querySelector('#list button').click();`);
+  await evaluate(`document.getElementById('search').value='ribs';document.getElementById('search').oninput();document.querySelector('#list button').click();`);
   await evaluate(`document.querySelector('#card-picture img').decode()`);
-  const nativeRibs=await evaluate(`({word:document.getElementById('word').textContent,native:document.querySelector('#card-picture img').src.startsWith('data:image/jpeg;base64,'),width:document.querySelector('#card-picture img').naturalWidth})`);
-  if(nativeRibs.word!=='Ribs'||!nativeRibs.native||nativeRibs.width!==500)throw Error('Native Ribs image failed: '+JSON.stringify(nativeRibs));
-  await evaluate(`document.getElementById('tab-words').click();document.getElementById('vocabulary-search').value='ribs';document.getElementById('vocabulary-search').oninput();var thumb=document.querySelector('.vocabulary-row img');thumb.src='missing-ribs-image.jpg';`);
-  await evaluate(`new Promise((resolve,reject)=>{const end=Date.now()+5000;const timer=setInterval(()=>{const img=document.querySelector('.vocabulary-row img');if(img.src.startsWith('data:')&&img.complete&&img.naturalWidth){clearInterval(timer);resolve(true);}else if(Date.now()>end){clearInterval(timer);reject(Error('Ribs thumbnail fallback failed'));}},25);})`);
-  console.log('Ribs native image and failed-URL thumbnail recovery:',JSON.stringify(nativeRibs));
+  const ribs=await evaluate(`({word:document.getElementById('word').textContent,embedded:document.querySelector('#card-picture img').src.startsWith('data:image/jpeg;base64,'),width:document.querySelector('#card-picture img').naturalWidth})`);
+  if(ribs.word!=='Ribs'||!ribs.width||(process.argv.includes('--apk')&&(!ribs.embedded||ribs.width!==384)))throw Error('Ribs image failed: '+JSON.stringify(ribs));
+  const ribsShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},sessionId);
+  await fs.writeFile(path.join(output,'ribs-offline-smoke.png'),Buffer.from(ribsShot.data,'base64'));
+  if(process.argv.includes('--apk')){
+    const decoded=await evaluate(`(async()=>{const images=Object.values(window.APP_CATALOG.images);let next=0,count=0;await Promise.all(Array.from({length:8},async()=>{while(next<images.length){const source=images[next++],data=window.APP_IMAGE_DATA[source.file];if(!data)throw Error('Missing embedded image '+source.file);const img=new Image();img.src=data;await img.decode();if(!img.naturalWidth)throw Error('Empty embedded image');count++;}}));return count;})()`);
+    if(decoded!==629)throw Error('Embedded image coverage mismatch: '+decoded);
+    console.log('All 629 embedded pictures decoded offline, with asset URLs blocked and native image bridge disabled.');
+  }
+  console.log('Ribs image:',JSON.stringify(ribs));
   console.log('Real mobile browser:',JSON.stringify({first,second,profile,vocabulary,dictionary}));
   await send('Browser.close');
 } finally {if(socket)socket.close();browser.kill();}

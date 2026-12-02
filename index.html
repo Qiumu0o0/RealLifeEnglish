@@ -24,7 +24,7 @@ button:focus-visible{outline:2px solid #285c3c;outline-offset:3px}
 .word-picture{margin:10px auto 18px;max-width:100%;width:320px}.word-picture>img{display:block;width:100%;height:210px;object-fit:contain;background:#f8faf6;border-radius:14px}.word-picture details{margin:8px 0 0;font-size:12px;color:#64766a;text-align:left;overflow-wrap:anywhere}.word-picture summary{font-size:12px}.word-picture p{margin:6px 0}.word-picture a{color:#285c3c}.compact-picture{width:112px;flex:0 0 112px;margin:0}.compact-picture>img{height:84px}.vocabulary-row{align-items:flex-start;justify-content:flex-start}.vocabulary-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:8px}.vocabulary-text span:last-child{text-align:left;color:#64766a}#card-picture{max-width:100%;width:100%}@media(max-width:480px){.word-picture>img{height:190px}.compact-picture{width:88px;flex-basis:88px}.compact-picture>img{height:70px}}
 @media(max-width:480px){header{flex-wrap:nowrap;gap:8px}header>div{flex-basis:auto;min-width:0}header h1{font-size:22px}header>.import{flex:0 0 auto;font-size:13px;padding:8px 10px}.toolbar{gap:6px}.toolbar button{flex:1 1 0;padding:9px 2px;font-size:12px;white-space:nowrap}.card{padding:16px}.word{min-height:1.5em;margin:10px 0}.word-picture{margin:6px auto 10px}.word-picture>img{height:150px}.compact-picture{margin:0}.compact-picture>img{height:70px}.actions{margin:12px 0}#position{margin:12px 0}}
 </style>
-<script src="bootstrap.js?v=1.10.3"></script>
+<script src="bootstrap.js?v=1.10.4"></script>
 </head>
 <body>
 <main>
@@ -58,13 +58,13 @@ button:focus-visible{outline:2px solid #285c3c;outline-offset:3px}
 <p>登录后同步词条学习状态；未登录记录仅保存在本机。注册密码至少 8 位，邮箱验证后再登录。</p><p id="auth-status" class="status" role="status" aria-live="polite"></p></div>
 <div class="profile-card"><h2>学习进度</h2><p id="profile-progress"></p></div>
 <div class="profile-card"><h2>发音声音</h2><div id="speech-engine-row" hidden><label for="speech-engine">TTS 引擎</label><select id="speech-engine" style="display:block;width:100%;padding:12px;margin-top:10px;font:inherit"></select><p id="speech-engine-status" class="status"></p></div><label for="speech-voice">英语语音</label><select id="speech-voice" style="display:block;width:100%;padding:12px;margin-top:10px;font:inherit"><option value="auto">自动选择</option></select><p id="speech-voice-status" class="status">正在读取设备语音……</p><p><button id="install-speech" hidden>安装语音包</button> <button id="refresh-speech" hidden>刷新语音列表</button></p><p><label><input id="auto-speak" type="checkbox"> 进入新卡片时自动朗读</label></p><p id="auto-speak-status" class="status">设置仅保存在当前设备。</p></div>
-<div class="profile-card"><h2>应用更新</h2><p>当前版本：1.10.3</p><button id="update">检查更新</button><p id="update-status" class="status" role="status" aria-live="polite"></p></div>
+<div class="profile-card"><h2>应用更新</h2><p>当前版本：1.10.4</p><button id="update">检查更新</button><p id="update-status" class="status" role="status" aria-live="polite"></p></div>
 </section>
 </main>
 <div id="dictionary-overlay" class="dictionary-overlay" hidden><div class="dictionary-card" role="dialog" aria-modal="true" aria-labelledby="dictionary-word"><h2 id="dictionary-word"></h2><p id="dictionary-phonetic"></p><p id="dictionary-meaning"></p><p id="dictionary-audio-status" class="status" role="status"></p><button id="dictionary-speak">🔊 发音</button> <button id="dictionary-close">关闭</button></div></div>
 <nav class="bottom-nav" aria-label="主导航"><button id="tab-study" class="primary" aria-current="page">学习</button><button id="tab-words">词表</button><button id="tab-profile">我的</button></nav>
-<script src="data/app/catalog.js?v=1.10.3"></script>
-<script src="cloud.js?v=1.10.3"></script>
-<script src="app.js?v=1.10.3"></script>
+<script src="data/app/catalog.js?v=1.10.4"></script>
+<script src="cloud.js?v=1.10.4"></script>
+<script src="app.js?v=1.10.4"></script>
 </body>
 </html>

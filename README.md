@@ -12,4 +12,6 @@
 
 学习页底部输入关键词后会搜索全部分类，包含已掌握词；例如 `apple` 会优先显示 `Apples`，并列出苹果汁等相关词组。支持英文、中文和已有的单复数别名匹配。点击搜索结果或词表中的词条可进入对应词卡，查看已掌握词时保留原有掌握状态。
 
+Android 构建调用 `scripts/build-embedded-images.py`，把本地素材生成最长边 384px 的 JPEG 显示副本，并作为 `APP_IMAGE_DATA` 直接嵌入安装包页面；沿用早期 Coles 配图版的离线打包方式。显示图片无需网络或原生图片接口，署名和许可随包保留。网页继续引用仓库内的本地图片文件。
+
 运行 `python scripts/verify-vocabulary-images.py` 检查全部词条覆盖率、许可、署名及图片校验值，再运行 `node scripts/build-catalog.mjs` 生成页面词库。Android 打包会包含本地图片，支持离线显示。联网采集脚本为 `scripts/collect-vocabulary-images.py`；候选图必须先进行内容与许可核对，将最终选择记录到 `data/app/image-review.json`，才能通过 `publish` 阶段生成映射。现有图片已保存在仓库，无需重新联网采集即可构建。

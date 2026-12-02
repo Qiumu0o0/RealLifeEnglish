@@ -123,27 +123,20 @@ function createWordImage(card,compact){
   image.alt=card.english+" 的参考图片："+source.title.replace(/^File:/,"");
   image.loading=compact?"lazy":"eager";image.decoding="async";
   const imageStatus=document.createElement("p");imageStatus.className="picture-note";imageStatus.hidden=true;
-  let triedNative=false;
-  function nativeImage(){
-    if(triedNative||!window.AndroidApp||typeof window.AndroidApp.getImageData!=="function")return "";
-    triedNative=true;
-    try {const data=window.AndroidApp.getImageData(source.file);return /^data:image\/(jpeg|png);base64,/.test(data)?data:"";}catch(_){return "";}
-  }
+  const embedded=window.APP_IMAGE_DATA&&window.APP_IMAGE_DATA[source.file];
   image.onload=()=>{image.hidden=false;imageStatus.hidden=true;};
   image.onerror=()=>{
-    const data=nativeImage();
-    if(data){image.src=data;return;}
     image.hidden=true;imageStatus.hidden=false;imageStatus.textContent="图片暂不可用，请重新打开词卡重试。";
   };
-  // The native reader avoids WebView-specific failures of intercepted asset URLs.
-  image.src=(!compact&&nativeImage())||source.file;
+  // APK builds embed every local thumbnail, matching the earlier Coles image pipeline.
+  image.src=embedded||source.file;
   summary.textContent=compact?"来源与许可":"图片来源与许可";credits.append(summary);
   caption.textContent="参考图："+source.title.replace(/^File:/,"")+"。署名："+(source.attribution||source.author)+"。";
   const origin=document.createElement("a"),license=document.createElement("a"),changes=document.createElement("p");
   origin.textContent=(source.provider||"Wikimedia Commons")+" 原图";origin.href=source.source_url;
   license.textContent=source.license;license.href=source.license_url;
   for(const link of [origin,license]){link.target="_blank";link.rel="noopener noreferrer";}
-  changes.textContent=source.changes;
+  changes.textContent=source.changes+(embedded?" App 显示副本：按方向校正，等比缩小至最长边 384px，透明背景转为白色，转存 JPEG。":"");
   credits.append(caption);credits.append(origin);credits.append(document.createTextNode(" · "));credits.append(license);credits.append(changes);
   credits.onclick=event=>event.stopPropagation();credits.onkeydown=event=>event.stopPropagation();
   figure.append(image);figure.append(credits);figure.append(imageStatus);
