@@ -2,6 +2,14 @@ package com.qiumu.reallifeenglish;
 
 /** Narrow exception for this project's authentication and progress APIs. */
 final class NetworkPolicy {
+    static boolean allowsImageSource(String scheme, String host, int port, String path) {
+        if (!"https".equalsIgnoreCase(scheme) || (port != -1 && port != 443) || path == null) return false;
+        return ("commons.wikimedia.org".equalsIgnoreCase(host) && path.startsWith("/wiki/File:"))
+                || ("creativecommons.org".equalsIgnoreCase(host)
+                    && (path.startsWith("/licenses/") || path.startsWith("/publicdomain/")))
+                || ("www.gnu.org".equalsIgnoreCase(host) && path.equals("/licenses/old-licenses/fdl-1.2.html"))
+                || ("github.com".equalsIgnoreCase(host) && path.startsWith("/twitter/twemoji/"));
+    }
     static boolean allowsExternalColes(String scheme, String host, int port) {
         return "https".equalsIgnoreCase(scheme)
                 && "www.coles.com.au".equalsIgnoreCase(host)

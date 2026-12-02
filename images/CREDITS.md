@@ -4,7 +4,7 @@
 
 这些图片的许可允许商业使用；它们各自的许可证独立于本项目代码。再发布时请保留作者、来源链接、许可证链接与修改说明；CC BY-SA 图片及其改编需遵守相同方式共享要求。公有领域图片仍保留来源以便追溯。Commons 的[再利用说明](https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia)可供参考。
 
-本地文件采用 Commons 生成的缩略图，`nashi-pears.jpg` 使用原文件，均未作其他编辑。`melon.jpg` 与 `rockmelon.jpg` 使用同一张图，分别保留既有文件路径。当前学习卡片没有显示这些素材；本次仅替换素材，不新增卡片图片功能。
+本地文件采用 Commons 生成的缩略图，`nashi-pears.jpg` 使用原文件，均未作其他编辑。`melon.jpg` 与 `rockmelon.jpg` 使用同一张图，分别保留既有文件路径。这份清单记录最初替换的 29 张素材；当前学习卡片和词表已接入全词库配图，完整来源见 [VOCABULARY-CREDITS.md](VOCABULARY-CREDITS.md)。
 
 | 本地文件 | 原作品及来源 | 作者 / 指定署名 | 许可证 |
 | --- | --- | --- | --- |

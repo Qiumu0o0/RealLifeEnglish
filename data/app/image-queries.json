@@ -1,0 +1,4142 @@
+{
+  "meat-seafood": {
+    "Pork Belly Bites::猪五花肉块": {
+      "topic": "Pork belly",
+      "english": "Pork Belly Bites",
+      "chinese": "猪五花肉块"
+    },
+    "Salmon::三文鱼": {
+      "topic": "Salmon as food",
+      "english": "Salmon",
+      "chinese": "三文鱼"
+    },
+    "Whole Chicken::整鸡": {
+      "topic": "Chicken meat",
+      "english": "Whole Chicken",
+      "chinese": "整鸡"
+    },
+    "Chicken Breast Fillet::鸡胸肉片": {
+      "topic": "Chicken breast",
+      "english": "Chicken Breast Fillet",
+      "chinese": "鸡胸肉片"
+    },
+    "Duck Legs::鸭腿": {
+      "topic": "Duck meat",
+      "english": "Duck Legs",
+      "chinese": "鸭腿"
+    },
+    "Chicken Tenderloins::鸡里脊": {
+      "topic": "Chicken meat",
+      "english": "Chicken Tenderloins",
+      "chinese": "鸡里脊"
+    },
+    "Chicken Breast Steak::鸡胸肉排": {
+      "topic": "Chicken breast",
+      "english": "Chicken Breast Steak",
+      "chinese": "鸡胸肉排"
+    },
+    "Beef Extra Lean Mince::特瘦牛肉末": {
+      "topic": "Ground beef",
+      "english": "Beef Extra Lean Mince",
+      "chinese": "特瘦牛肉末"
+    },
+    "Chicken Breast Diced::鸡胸肉丁": {
+      "topic": "Chicken breast",
+      "english": "Chicken Breast Diced",
+      "chinese": "鸡胸肉丁"
+    },
+    "Beef Regular Mince::普通牛肉末": {
+      "topic": "Ground beef",
+      "english": "Beef Regular Mince",
+      "chinese": "普通牛肉末"
+    },
+    "Chicken Kebabs::鸡肉串": {
+      "topic": "Kebab",
+      "english": "Chicken Kebabs",
+      "chinese": "鸡肉串"
+    },
+    "Pork Loin Chops::猪里脊带骨肉排": {
+      "topic": "Pork chop",
+      "english": "Pork Loin Chops",
+      "chinese": "猪里脊带骨肉排"
+    },
+    "Porterhouse Steak::西冷牛排": {
+      "topic": "T-bone steak",
+      "english": "Porterhouse Steak",
+      "chinese": "西冷牛排"
+    },
+    "Beef Mince::牛肉末": {
+      "topic": "Ground beef",
+      "english": "Beef Mince",
+      "chinese": "牛肉末"
+    },
+    "Chicken Breast Schnitzel::裹粉鸡胸肉排": {
+      "topic": "Schnitzel",
+      "english": "Chicken Breast Schnitzel",
+      "chinese": "裹粉鸡胸肉排"
+    },
+    "Beef Stir Fry::炒制用牛肉": {
+      "topic": "Stir frying",
+      "english": "Beef Stir Fry",
+      "chinese": "炒制用牛肉"
+    },
+    "Chicken Mince::鸡肉末": {
+      "topic": "Chicken meat",
+      "english": "Chicken Mince",
+      "chinese": "鸡肉末"
+    },
+    "Pork 3 Star Regular Mince::普通猪肉末": {
+      "topic": "Ground pork",
+      "english": "Pork 3 Star Regular Mince",
+      "chinese": "普通猪肉末"
+    },
+    "Pork Belly::猪五花肉": {
+      "topic": "Pork belly",
+      "english": "Pork Belly",
+      "chinese": "猪五花肉"
+    },
+    "Pork Loin Steaks::猪里脊肉排": {
+      "topic": "Pork chop",
+      "english": "Pork Loin Steaks",
+      "chinese": "猪里脊肉排"
+    },
+    "Chicken Breast::鸡胸肉": {
+      "topic": "Chicken breast",
+      "english": "Chicken Breast",
+      "chinese": "鸡胸肉"
+    },
+    "Chicken Thigh::鸡腿肉": {
+      "topic": "Chicken meat",
+      "english": "Chicken Thigh",
+      "chinese": "鸡腿肉"
+    },
+    "Chicken Wings::鸡翅": {
+      "topic": "Chicken wings",
+      "english": "Chicken Wings",
+      "chinese": "鸡翅"
+    },
+    "Drumsticks::鸡小腿": {
+      "topic": "Chicken meat",
+      "english": "Drumsticks",
+      "chinese": "鸡小腿"
+    },
+    "Turkey::火鸡肉": {
+      "topic": "Turkey meat",
+      "english": "Turkey",
+      "chinese": "火鸡肉"
+    },
+    "Duck::鸭肉": {
+      "topic": "Duck meat",
+      "english": "Duck",
+      "chinese": "鸭肉"
+    },
+    "Pork Mince::猪肉末": {
+      "topic": "Ground pork",
+      "english": "Pork Mince",
+      "chinese": "猪肉末"
+    },
+    "Lamb Mince::羊肉末": {
+      "topic": "Lamb and mutton",
+      "english": "Lamb Mince",
+      "chinese": "羊肉末"
+    },
+    "Sausages::香肠": {
+      "topic": "Sausage",
+      "english": "Sausages",
+      "chinese": "香肠"
+    },
+    "Burgers::汉堡肉饼": {
+      "topic": "Hamburger",
+      "english": "Burgers",
+      "chinese": "汉堡肉饼"
+    },
+    "Meatballs::肉丸": {
+      "topic": "Meatball",
+      "english": "Meatballs",
+      "chinese": "肉丸"
+    },
+    "Ribs::肋排": {
+      "topic": "Pork ribs",
+      "english": "Ribs",
+      "chinese": "肋排"
+    },
+    "Pork Belly::五花肉": {
+      "topic": "Pork belly",
+      "english": "Pork Belly",
+      "chinese": "五花肉"
+    },
+    "Lamb Cutlets::羊肋排": {
+      "topic": "Lamb and mutton",
+      "english": "Lamb Cutlets",
+      "chinese": "羊肋排"
+    },
+    "Lamb Shanks::羊小腿": {
+      "topic": "Lamb and mutton",
+      "english": "Lamb Shanks",
+      "chinese": "羊小腿"
+    },
+    "Lamb Leg::羊腿": {
+      "topic": "Lamb and mutton",
+      "english": "Lamb Leg",
+      "chinese": "羊腿"
+    },
+    "Rump Steak::臀肉牛排": {
+      "topic": "Rump steak",
+      "english": "Rump Steak",
+      "chinese": "臀肉牛排"
+    },
+    "Scotch Fillet::肉眼牛排": {
+      "topic": "Rib eye steak",
+      "english": "Scotch Fillet",
+      "chinese": "肉眼牛排"
+    },
+    "Eye Fillet::菲力牛排": {
+      "topic": "Beef tenderloin",
+      "english": "Eye Fillet",
+      "chinese": "菲力牛排"
+    },
+    "Brisket::牛胸肉": {
+      "topic": "Brisket",
+      "english": "Brisket",
+      "chinese": "牛胸肉"
+    },
+    "Veal::小牛肉": {
+      "topic": "Veal",
+      "english": "Veal",
+      "chinese": "小牛肉"
+    },
+    "Kangaroo::袋鼠肉": {
+      "topic": "Kangaroo meat",
+      "english": "Kangaroo",
+      "chinese": "袋鼠肉"
+    },
+    "Tuna::金枪鱼": {
+      "topic": "Tuna",
+      "english": "Tuna",
+      "chinese": "金枪鱼"
+    },
+    "Trout::鳟鱼": {
+      "topic": "Trout",
+      "english": "Trout",
+      "chinese": "鳟鱼"
+    },
+    "Basa::巴沙鱼": {
+      "topic": "Basa fish",
+      "english": "Basa",
+      "chinese": "巴沙鱼"
+    },
+    "Prawns::虾": {
+      "topic": "Shrimp and prawn as food",
+      "english": "Prawns",
+      "chinese": "虾"
+    },
+    "Mussels::青口贝": {
+      "topic": "Mussel",
+      "english": "Mussels",
+      "chinese": "青口贝"
+    },
+    "Octopus::章鱼": {
+      "topic": "Octopus as food",
+      "english": "Octopus",
+      "chinese": "章鱼"
+    },
+    "Crab::螃蟹": {
+      "topic": "Crab meat",
+      "english": "Crab",
+      "chinese": "螃蟹"
+    }
+  },
+  "fruit-vegetables": {
+    "Avocados::牛油果／鳄梨": {
+      "topic": "Avocado",
+      "english": "Avocados",
+      "chinese": "牛油果／鳄梨"
+    },
+    "Raspberries::覆盆子／树莓": {
+      "topic": "Raspberry",
+      "english": "Raspberries",
+      "chinese": "覆盆子／树莓"
+    },
+    "Blackberries::黑莓": {
+      "topic": "Blackberry",
+      "english": "Blackberries",
+      "chinese": "黑莓"
+    },
+    "Mangoes::芒果": {
+      "topic": "Mango",
+      "english": "Mangoes",
+      "chinese": "芒果"
+    },
+    "Apples::苹果": {
+      "topic": "Apple",
+      "english": "Apples",
+      "chinese": "苹果"
+    },
+    "Mandarins::橘子": {
+      "topic": "Mandarin orange",
+      "english": "Mandarins",
+      "chinese": "橘子"
+    },
+    "Lemons::柠檬": {
+      "topic": "Lemon",
+      "english": "Lemons",
+      "chinese": "柠檬"
+    },
+    "Limes::青柠": {
+      "topic": "Lime (fruit)",
+      "english": "Limes",
+      "chinese": "青柠"
+    },
+    "Kiwifruit::猕猴桃／奇异果": {
+      "topic": "Kiwifruit",
+      "english": "Kiwifruit",
+      "chinese": "猕猴桃／奇异果"
+    },
+    "Oranges::橙子": {
+      "topic": "Orange (fruit)",
+      "english": "Oranges",
+      "chinese": "橙子"
+    },
+    "Blueberries::蓝莓": {
+      "topic": "Blueberry",
+      "english": "Blueberries",
+      "chinese": "蓝莓"
+    },
+    "Grapes::葡萄": {
+      "topic": "Grape",
+      "english": "Grapes",
+      "chinese": "葡萄"
+    },
+    "Honeydew Melon::蜜瓜": {
+      "topic": "Honeydew (melon)",
+      "english": "Honeydew Melon",
+      "chinese": "蜜瓜"
+    },
+    "Papaya::木瓜": {
+      "topic": "Papaya",
+      "english": "Papaya",
+      "chinese": "木瓜"
+    },
+    "Grapefruit::葡萄柚／西柚": {
+      "topic": "Grapefruit",
+      "english": "Grapefruit",
+      "chinese": "葡萄柚／西柚"
+    },
+    "Bananas::香蕉": {
+      "topic": "Banana",
+      "english": "Bananas",
+      "chinese": "香蕉"
+    },
+    "Watermelon::西瓜": {
+      "topic": "Watermelon",
+      "english": "Watermelon",
+      "chinese": "西瓜"
+    },
+    "Pears::梨": {
+      "topic": "Pear",
+      "english": "Pears",
+      "chinese": "梨"
+    },
+    "Pineapple::菠萝": {
+      "topic": "Pineapple",
+      "english": "Pineapple",
+      "chinese": "菠萝"
+    },
+    "Melon::甜瓜": {
+      "topic": "Cantaloupe",
+      "english": "Melon",
+      "chinese": "甜瓜"
+    },
+    "Fruit Salad::水果沙拉": {
+      "topic": "Fruit salad",
+      "english": "Fruit Salad",
+      "chinese": "水果沙拉"
+    },
+    "Rockmelon::哈密瓜／网纹甜瓜": {
+      "topic": "Cantaloupe",
+      "english": "Rockmelon",
+      "chinese": "哈密瓜／网纹甜瓜"
+    },
+    "Pomegranate Arils::石榴籽": {
+      "topic": "Pomegranate",
+      "english": "Pomegranate Arils",
+      "chinese": "石榴籽"
+    },
+    "Nashi Pears::亚洲梨": {
+      "topic": "Pyrus pyrifolia",
+      "english": "Nashi Pears",
+      "chinese": "亚洲梨"
+    },
+    "Dragonfruit::火龙果": {
+      "topic": "Pitaya",
+      "english": "Dragonfruit",
+      "chinese": "火龙果"
+    },
+    "Coconut::椰子": {
+      "topic": "Coconut",
+      "english": "Coconut",
+      "chinese": "椰子"
+    },
+    "Strawberries::草莓": {
+      "topic": "Strawberry",
+      "english": "Strawberries",
+      "chinese": "草莓"
+    },
+    "Pomegranate::石榴": {
+      "topic": "Pomegranate",
+      "english": "Pomegranate",
+      "chinese": "石榴"
+    },
+    "Passionfruit::百香果": {
+      "topic": "Passion fruit",
+      "english": "Passionfruit",
+      "chinese": "百香果"
+    },
+    "Cucumbers::黄瓜": {
+      "topic": "Cucumber",
+      "english": "Cucumbers",
+      "chinese": "黄瓜"
+    },
+    "Baby Spinach::嫩菠菜": {
+      "topic": "Spinach",
+      "english": "Baby Spinach",
+      "chinese": "嫩菠菜"
+    },
+    "Cauliflower::花椰菜／菜花": {
+      "topic": "Cauliflower",
+      "english": "Cauliflower",
+      "chinese": "花椰菜／菜花"
+    },
+    "Butternut Pumpkin::奶油南瓜": {
+      "topic": "Butternut squash",
+      "english": "Butternut Pumpkin",
+      "chinese": "奶油南瓜"
+    },
+    "Salad Mix::混合沙拉菜": {
+      "topic": "Salad",
+      "english": "Salad Mix",
+      "chinese": "混合沙拉菜"
+    },
+    "Mushrooms::蘑菇": {
+      "topic": "Mushroom",
+      "english": "Mushrooms",
+      "chinese": "蘑菇"
+    },
+    "Red Onion::红洋葱": {
+      "topic": "Red onion",
+      "english": "Red Onion",
+      "chinese": "红洋葱"
+    },
+    "Rocket::芝麻菜": {
+      "topic": "Eruca vesicaria",
+      "english": "Rocket",
+      "chinese": "芝麻菜"
+    },
+    "Iceberg::球生菜": {
+      "topic": "Iceberg lettuce",
+      "english": "Iceberg",
+      "chinese": "球生菜"
+    },
+    "Caesar Salad::凯撒沙拉": {
+      "topic": "Caesar salad",
+      "english": "Caesar Salad",
+      "chinese": "凯撒沙拉"
+    },
+    "Broccoli::西兰花": {
+      "topic": "Broccoli",
+      "english": "Broccoli",
+      "chinese": "西兰花"
+    },
+    "Tomatoes::番茄": {
+      "topic": "Tomato",
+      "english": "Tomatoes",
+      "chinese": "番茄"
+    },
+    "Pumpkin::南瓜": {
+      "topic": "Pumpkin",
+      "english": "Pumpkin",
+      "chinese": "南瓜"
+    },
+    "Pasta Salad::意面沙拉": {
+      "topic": "Pasta salad",
+      "english": "Pasta Salad",
+      "chinese": "意面沙拉"
+    },
+    "Coleslaw::卷心菜丝沙拉": {
+      "topic": "Coleslaw",
+      "english": "Coleslaw",
+      "chinese": "卷心菜丝沙拉"
+    },
+    "Pistachios::开心果": {
+      "topic": "Pistachio",
+      "english": "Pistachios",
+      "chinese": "开心果"
+    },
+    "Kale::羽衣甘蓝": {
+      "topic": "Kale",
+      "english": "Kale",
+      "chinese": "羽衣甘蓝"
+    },
+    "Potato Salad::土豆沙拉": {
+      "topic": "Potato salad",
+      "english": "Potato Salad",
+      "chinese": "土豆沙拉"
+    },
+    "Mixed Nuts::混合坚果": {
+      "topic": "Mixed nuts",
+      "english": "Mixed Nuts",
+      "chinese": "混合坚果"
+    },
+    "Almonds::杏仁": {
+      "topic": "Almond",
+      "english": "Almonds",
+      "chinese": "杏仁"
+    },
+    "Asparagus::芦笋": {
+      "topic": "Asparagus",
+      "english": "Asparagus",
+      "chinese": "芦笋"
+    },
+    "Potatoes::土豆": {
+      "topic": "Potato",
+      "english": "Potatoes",
+      "chinese": "土豆"
+    },
+    "Sweet Potato::红薯": {
+      "topic": "Sweet potato",
+      "english": "Sweet Potato",
+      "chinese": "红薯"
+    },
+    "Carrots::胡萝卜": {
+      "topic": "Carrot",
+      "english": "Carrots",
+      "chinese": "胡萝卜"
+    },
+    "Celery::芹菜": {
+      "topic": "Celery",
+      "english": "Celery",
+      "chinese": "芹菜"
+    },
+    "Cabbage::卷心菜": {
+      "topic": "Cabbage",
+      "english": "Cabbage",
+      "chinese": "卷心菜"
+    },
+    "Wombok::大白菜": {
+      "topic": "Napa cabbage",
+      "english": "Wombok",
+      "chinese": "大白菜"
+    },
+    "Savoy Cabbage::皱叶甘蓝": {
+      "topic": "Savoy cabbage",
+      "english": "Savoy Cabbage",
+      "chinese": "皱叶甘蓝"
+    },
+    "Capsicum::甜椒": {
+      "topic": "Bell pepper",
+      "english": "Capsicum",
+      "chinese": "甜椒"
+    },
+    "Eggplant::茄子": {
+      "topic": "Eggplant",
+      "english": "Eggplant",
+      "chinese": "茄子"
+    },
+    "Zucchini::西葫芦": {
+      "topic": "Zucchini",
+      "english": "Zucchini",
+      "chinese": "西葫芦"
+    },
+    "Garlic::大蒜": {
+      "topic": "Garlic",
+      "english": "Garlic",
+      "chinese": "大蒜"
+    },
+    "Garlic Cloves::蒜瓣": {
+      "topic": "Garlic",
+      "english": "Garlic Cloves",
+      "chinese": "蒜瓣"
+    },
+    "Ginger::姜": {
+      "topic": "Ginger",
+      "english": "Ginger",
+      "chinese": "姜"
+    },
+    "Brown Onions::黄洋葱": {
+      "topic": "Onion",
+      "english": "Brown Onions",
+      "chinese": "黄洋葱"
+    },
+    "Shallots::红葱头": {
+      "topic": "Shallot",
+      "english": "Shallots",
+      "chinese": "红葱头"
+    },
+    "Spring Onions::小葱": {
+      "topic": "Scallion",
+      "english": "Spring Onions",
+      "chinese": "小葱"
+    },
+    "Leeks::韭葱": {
+      "topic": "Leek",
+      "english": "Leeks",
+      "chinese": "韭葱"
+    },
+    "Beetroot::甜菜根": {
+      "topic": "Beetroot",
+      "english": "Beetroot",
+      "chinese": "甜菜根"
+    },
+    "Radish::小萝卜": {
+      "topic": "Radish",
+      "english": "Radish",
+      "chinese": "小萝卜"
+    },
+    "Swedes::芜菁甘蓝": {
+      "topic": "Rutabaga",
+      "english": "Swedes",
+      "chinese": "芜菁甘蓝"
+    },
+    "Turnips::芜菁": {
+      "topic": "Turnip",
+      "english": "Turnips",
+      "chinese": "芜菁"
+    },
+    "Fennel::茴香球茎": {
+      "topic": "Fennel",
+      "english": "Fennel",
+      "chinese": "茴香球茎"
+    },
+    "Silverbeet::叶用甜菜": {
+      "topic": "Chard",
+      "english": "Silverbeet",
+      "chinese": "叶用甜菜"
+    },
+    "Brussels Sprouts::抱子甘蓝": {
+      "topic": "Brussels sprout",
+      "english": "Brussels Sprouts",
+      "chinese": "抱子甘蓝"
+    },
+    "Choy Sum::菜心": {
+      "topic": "Choy sum",
+      "english": "Choy Sum",
+      "chinese": "菜心"
+    },
+    "Sweet Corn::甜玉米": {
+      "topic": "Sweet corn",
+      "english": "Sweet Corn",
+      "chinese": "甜玉米"
+    },
+    "Green Beans::四季豆": {
+      "topic": "Green bean",
+      "english": "Green Beans",
+      "chinese": "四季豆"
+    },
+    "Sugar Snap Peas::甜豆": {
+      "topic": "Snap pea",
+      "english": "Sugar Snap Peas",
+      "chinese": "甜豆"
+    },
+    "Watercress::西洋菜": {
+      "topic": "Watercress",
+      "english": "Watercress",
+      "chinese": "西洋菜"
+    },
+    "Lettuce::生菜": {
+      "topic": "Lettuce",
+      "english": "Lettuce",
+      "chinese": "生菜"
+    },
+    "Cos Lettuce::罗马生菜": {
+      "topic": "Romaine lettuce",
+      "english": "Cos Lettuce",
+      "chinese": "罗马生菜"
+    },
+    "Chillies::辣椒": {
+      "topic": "Chili pepper",
+      "english": "Chillies",
+      "chinese": "辣椒"
+    },
+    "Jalapeno::墨西哥辣椒": {
+      "topic": "Jalapeño",
+      "english": "Jalapeno",
+      "chinese": "墨西哥辣椒"
+    },
+    "Coriander::香菜": {
+      "topic": "Coriander",
+      "english": "Coriander",
+      "chinese": "香菜"
+    },
+    "Parsley::欧芹": {
+      "topic": "Parsley",
+      "english": "Parsley",
+      "chinese": "欧芹"
+    },
+    "Basil::罗勒": {
+      "topic": "Basil",
+      "english": "Basil",
+      "chinese": "罗勒"
+    },
+    "Mint::薄荷": {
+      "topic": "Mentha",
+      "english": "Mint",
+      "chinese": "薄荷"
+    },
+    "Vietnamese Mint::越南香菜": {
+      "topic": "Persicaria odorata",
+      "english": "Vietnamese Mint",
+      "chinese": "越南香菜"
+    },
+    "Thyme::百里香": {
+      "topic": "Thyme",
+      "english": "Thyme",
+      "chinese": "百里香"
+    },
+    "Rosemary::迷迭香": {
+      "topic": "Rosemary",
+      "english": "Rosemary",
+      "chinese": "迷迭香"
+    },
+    "Sage::鼠尾草": {
+      "topic": "Salvia officinalis",
+      "english": "Sage",
+      "chinese": "鼠尾草"
+    },
+    "Dill::莳萝": {
+      "topic": "Dill",
+      "english": "Dill",
+      "chinese": "莳萝"
+    },
+    "Chives::细香葱": {
+      "topic": "Chives",
+      "english": "Chives",
+      "chinese": "细香葱"
+    },
+    "Oregano::牛至": {
+      "topic": "Oregano",
+      "english": "Oregano",
+      "chinese": "牛至"
+    },
+    "Lemongrass::柠檬草": {
+      "topic": "Lemongrass",
+      "english": "Lemongrass",
+      "chinese": "柠檬草"
+    },
+    "Oyster Mushrooms::平菇": {
+      "topic": "Pleurotus ostreatus",
+      "english": "Oyster Mushrooms",
+      "chinese": "平菇"
+    },
+    "Shiitake Mushrooms::香菇": {
+      "topic": "Shiitake",
+      "english": "Shiitake Mushrooms",
+      "chinese": "香菇"
+    },
+    "Cashews::腰果": {
+      "topic": "Cashew",
+      "english": "Cashews",
+      "chinese": "腰果"
+    },
+    "Walnut::核桃": {
+      "topic": "Walnut",
+      "english": "Walnut",
+      "chinese": "核桃"
+    },
+    "Macadamias::夏威夷果": {
+      "topic": "Macadamia",
+      "english": "Macadamias",
+      "chinese": "夏威夷果"
+    },
+    "Brazil Nuts::巴西坚果": {
+      "topic": "Brazil nut",
+      "english": "Brazil Nuts",
+      "chinese": "巴西坚果"
+    },
+    "Dates::椰枣": {
+      "topic": "Date palm",
+      "english": "Dates",
+      "chinese": "椰枣"
+    },
+    "Sultanas::浅色葡萄干": {
+      "topic": "Sultana (grape)",
+      "english": "Sultanas",
+      "chinese": "浅色葡萄干"
+    },
+    "Dried Apricot::杏干": {
+      "topic": "Dried apricot",
+      "english": "Dried Apricot",
+      "chinese": "杏干"
+    },
+    "Dried Mango::芒果干": {
+      "topic": "Dried fruit",
+      "english": "Dried Mango",
+      "chinese": "芒果干"
+    },
+    "Rhubarb::食用大黄": {
+      "topic": "Rhubarb",
+      "english": "Rhubarb",
+      "chinese": "食用大黄"
+    },
+    "Apricot::杏": {
+      "topic": "Apricot",
+      "english": "Apricot",
+      "chinese": "杏"
+    },
+    "Blood Oranges::血橙": {
+      "topic": "Blood orange",
+      "english": "Blood Oranges",
+      "chinese": "血橙"
+    },
+    "Chrysanthemum::菊花": {
+      "topic": "Chrysanthemum",
+      "english": "Chrysanthemum",
+      "chinese": "菊花"
+    },
+    "Rose::玫瑰": {
+      "topic": "Rose",
+      "english": "Rose",
+      "chinese": "玫瑰"
+    },
+    "Bouquet::花束": {
+      "topic": "Flower bouquet",
+      "english": "Bouquet",
+      "chinese": "花束"
+    }
+  },
+  "dairy-eggs-fridge": {
+    "Yoghurt::酸奶": {
+      "topic": "Yogurt",
+      "english": "Yoghurt",
+      "chinese": "酸奶"
+    },
+    "Cheese::奶酪": {
+      "topic": "Cheese",
+      "english": "Cheese",
+      "chinese": "奶酪"
+    },
+    "Haloumi::哈罗米奶酪": {
+      "topic": "Halloumi",
+      "english": "Haloumi",
+      "chinese": "哈罗米奶酪"
+    },
+    "Margarine::人造黄油": {
+      "topic": "Margarine",
+      "english": "Margarine",
+      "chinese": "人造黄油"
+    },
+    "Oat Uht Milk::超高温灭菌燕麦奶": {
+      "topic": "Oat milk",
+      "english": "Oat Uht Milk",
+      "chinese": "超高温灭菌燕麦奶"
+    },
+    "Pudding::布丁": {
+      "topic": "Pudding",
+      "english": "Pudding",
+      "chinese": "布丁"
+    },
+    "Veggie Strips::蔬菜条": {
+      "topic": "Meat analogue",
+      "english": "Veggie Strips",
+      "chinese": "蔬菜条"
+    },
+    "Chicken Parma::帕尔马风味鸡排": {
+      "topic": "Chicken parmigiana",
+      "english": "Chicken Parma",
+      "chinese": "帕尔马风味鸡排"
+    },
+    "Chicken Leek Pie::鸡肉韭葱派": {
+      "topic": "Chicken pie",
+      "english": "Chicken Leek Pie",
+      "chinese": "鸡肉韭葱派"
+    },
+    "Braised Beef::炖牛肉": {
+      "topic": "Beef stew",
+      "english": "Braised Beef",
+      "chinese": "炖牛肉"
+    },
+    "Lasagne::千层面": {
+      "topic": "Lasagne",
+      "english": "Lasagne",
+      "chinese": "千层面"
+    },
+    "Cannelloni::意式烤馅卷": {
+      "topic": "Cannelloni",
+      "english": "Cannelloni",
+      "chinese": "意式烤馅卷"
+    },
+    "Butter Chicken::黄油鸡": {
+      "topic": "Butter chicken",
+      "english": "Butter Chicken",
+      "chinese": "黄油鸡"
+    },
+    "Chicken Satay::沙爹鸡肉": {
+      "topic": "Chicken satay",
+      "english": "Chicken Satay",
+      "chinese": "沙爹鸡肉"
+    },
+    "Fried Rice::炒饭": {
+      "topic": "Fried rice",
+      "english": "Fried Rice",
+      "chinese": "炒饭"
+    },
+    "Mac & Cheese::奶酪通心粉": {
+      "topic": "Macaroni and cheese",
+      "english": "Mac & Cheese",
+      "chinese": "奶酪通心粉"
+    },
+    "Noodles::面条": {
+      "topic": "Noodle",
+      "english": "Noodles",
+      "chinese": "面条"
+    },
+    "Pizza::披萨": {
+      "topic": "Pizza",
+      "english": "Pizza",
+      "chinese": "披萨"
+    },
+    "Cottage Pie::牛肉土豆泥派": {
+      "topic": "Shepherd's pie",
+      "english": "Cottage Pie",
+      "chinese": "牛肉土豆泥派"
+    },
+    "Spaghetti Carbonara::卡邦尼意面": {
+      "topic": "Carbonara",
+      "english": "Spaghetti Carbonara",
+      "chinese": "卡邦尼意面"
+    },
+    "Full Cream Milk::全脂牛奶": {
+      "topic": "Milk",
+      "english": "Full Cream Milk",
+      "chinese": "全脂牛奶"
+    },
+    "Skim Milk::脱脂牛奶": {
+      "topic": "Skimmed milk",
+      "english": "Skim Milk",
+      "chinese": "脱脂牛奶"
+    },
+    "Lactose Free Milk::无乳糖牛奶": {
+      "topic": "Lactose-free milk",
+      "english": "Lactose Free Milk",
+      "chinese": "无乳糖牛奶"
+    },
+    "Almond Milk::杏仁奶": {
+      "topic": "Almond milk",
+      "english": "Almond Milk",
+      "chinese": "杏仁奶"
+    },
+    "Oat Milk::燕麦奶": {
+      "topic": "Oat milk",
+      "english": "Oat Milk",
+      "chinese": "燕麦奶"
+    },
+    "Soy Milk::豆奶": {
+      "topic": "Soy milk",
+      "english": "Soy Milk",
+      "chinese": "豆奶"
+    },
+    "Coconut Milk::椰奶": {
+      "topic": "Coconut milk",
+      "english": "Coconut Milk",
+      "chinese": "椰奶"
+    },
+    "Rice Milk::米奶": {
+      "topic": "Rice milk",
+      "english": "Rice Milk",
+      "chinese": "米奶"
+    },
+    "Buttermilk::酪乳": {
+      "topic": "Buttermilk",
+      "english": "Buttermilk",
+      "chinese": "酪乳"
+    },
+    "Butter::黄油": {
+      "topic": "Butter",
+      "english": "Butter",
+      "chinese": "黄油"
+    },
+    "Thickened Cream::增稠奶油": {
+      "topic": "Cream",
+      "english": "Thickened Cream",
+      "chinese": "增稠奶油"
+    },
+    "Sour Cream::酸奶油": {
+      "topic": "Sour cream",
+      "english": "Sour Cream",
+      "chinese": "酸奶油"
+    },
+    "Custard::蛋奶酱": {
+      "topic": "Custard",
+      "english": "Custard",
+      "chinese": "蛋奶酱"
+    },
+    "Kefir::开菲尔发酵乳": {
+      "topic": "Kefir",
+      "english": "Kefir",
+      "chinese": "开菲尔发酵乳"
+    },
+    "Cheddar::切达奶酪": {
+      "topic": "Cheddar cheese",
+      "english": "Cheddar",
+      "chinese": "切达奶酪"
+    },
+    "Mozzarella::马苏里拉奶酪": {
+      "topic": "Mozzarella",
+      "english": "Mozzarella",
+      "chinese": "马苏里拉奶酪"
+    },
+    "Parmesan::帕尔马干酪": {
+      "topic": "Parmigiano Reggiano",
+      "english": "Parmesan",
+      "chinese": "帕尔马干酪"
+    },
+    "Brie::布里奶酪": {
+      "topic": "Brie",
+      "english": "Brie",
+      "chinese": "布里奶酪"
+    },
+    "Camembert::卡芒贝尔奶酪": {
+      "topic": "Camembert",
+      "english": "Camembert",
+      "chinese": "卡芒贝尔奶酪"
+    },
+    "Feta::菲达奶酪": {
+      "topic": "Feta",
+      "english": "Feta",
+      "chinese": "菲达奶酪"
+    },
+    "Ricotta::乳清奶酪": {
+      "topic": "Ricotta",
+      "english": "Ricotta",
+      "chinese": "乳清奶酪"
+    },
+    "Cottage Cheese::茅屋奶酪": {
+      "topic": "Cottage cheese",
+      "english": "Cottage Cheese",
+      "chinese": "茅屋奶酪"
+    },
+    "Cream Cheese::奶油奶酪": {
+      "topic": "Cream cheese",
+      "english": "Cream Cheese",
+      "chinese": "奶油奶酪"
+    },
+    "Halloumi::哈罗米奶酪": {
+      "topic": "Halloumi",
+      "english": "Halloumi",
+      "chinese": "哈罗米奶酪"
+    },
+    "Mascarpone::马斯卡彭奶酪": {
+      "topic": "Mascarpone",
+      "english": "Mascarpone",
+      "chinese": "马斯卡彭奶酪"
+    },
+    "Bacon::培根": {
+      "topic": "Bacon",
+      "english": "Bacon",
+      "chinese": "培根"
+    },
+    "Ham::火腿": {
+      "topic": "Ham",
+      "english": "Ham",
+      "chinese": "火腿"
+    },
+    "Tofu::豆腐": {
+      "topic": "Tofu",
+      "english": "Tofu",
+      "chinese": "豆腐"
+    },
+    "Tempeh::天贝": {
+      "topic": "Tempeh",
+      "english": "Tempeh",
+      "chinese": "天贝"
+    },
+    "Hummus::鹰嘴豆泥": {
+      "topic": "Hummus",
+      "english": "Hummus",
+      "chinese": "鹰嘴豆泥"
+    },
+    "Guacamole::牛油果酱": {
+      "topic": "Guacamole",
+      "english": "Guacamole",
+      "chinese": "牛油果酱"
+    },
+    "Pesto::青酱": {
+      "topic": "Pesto",
+      "english": "Pesto",
+      "chinese": "青酱"
+    },
+    "Gnocchi::意式土豆团子": {
+      "topic": "Gnocchi",
+      "english": "Gnocchi",
+      "chinese": "意式土豆团子"
+    },
+    "Ravioli::意式馅饺": {
+      "topic": "Ravioli",
+      "english": "Ravioli",
+      "chinese": "意式馅饺"
+    },
+    "Tortellini::意式环形馅饺": {
+      "topic": "Tortellini",
+      "english": "Tortellini",
+      "chinese": "意式环形馅饺"
+    },
+    "Quiche::法式咸派": {
+      "topic": "Quiche",
+      "english": "Quiche",
+      "chinese": "法式咸派"
+    }
+  },
+  "bakery": {
+    "Cookie::曲奇饼干": {
+      "topic": "Cookie",
+      "english": "Cookie",
+      "chinese": "曲奇饼干"
+    },
+    "Scrolls::卷状面包": {
+      "topic": "Cinnamon roll",
+      "english": "Scrolls",
+      "chinese": "卷状面包"
+    },
+    "Cakes::蛋糕": {
+      "topic": "Cake",
+      "english": "Cakes",
+      "chinese": "蛋糕"
+    },
+    "Pizza Base::披萨饼底": {
+      "topic": "Pizza dough",
+      "english": "Pizza Base",
+      "chinese": "披萨饼底"
+    },
+    "Crumpet::英式酵母松饼": {
+      "topic": "Crumpet",
+      "english": "Crumpet",
+      "chinese": "英式酵母松饼"
+    },
+    "Biscuits::饼干": {
+      "topic": "Biscuits",
+      "english": "Biscuits",
+      "chinese": "饼干"
+    },
+    "Danish::丹麦酥": {
+      "topic": "Danish pastry",
+      "english": "Danish",
+      "chinese": "丹麦酥"
+    },
+    "Donuts::甜甜圈": {
+      "topic": "Doughnut",
+      "english": "Donuts",
+      "chinese": "甜甜圈"
+    },
+    "Pancakes::薄煎饼": {
+      "topic": "Pancake",
+      "english": "Pancakes",
+      "chinese": "薄煎饼"
+    },
+    "Vienna::维也纳面包": {
+      "topic": "Vienna bread",
+      "english": "Vienna",
+      "chinese": "维也纳面包"
+    },
+    "Sourdough::酸种面包": {
+      "topic": "Sourdough",
+      "english": "Sourdough",
+      "chinese": "酸种面包"
+    },
+    "Turnover::折叠馅酥饼": {
+      "topic": "Turnover (food)",
+      "english": "Turnover",
+      "chinese": "折叠馅酥饼"
+    },
+    "Brioche Burger Buns::布里欧修汉堡面包": {
+      "topic": "Brioche",
+      "english": "Brioche Burger Buns",
+      "chinese": "布里欧修汉堡面包"
+    },
+    "Brioche Sliders::迷你布里欧修汉堡面包": {
+      "topic": "Brioche",
+      "english": "Brioche Sliders",
+      "chinese": "迷你布里欧修汉堡面包"
+    },
+    "Wraps::卷饼": {
+      "topic": "Wrap (food)",
+      "english": "Wraps",
+      "chinese": "卷饼"
+    },
+    "Banana Bread::香蕉面包": {
+      "topic": "Banana bread",
+      "english": "Banana Bread",
+      "chinese": "香蕉面包"
+    },
+    "Fruit Loaf::水果面包": {
+      "topic": "Raisin bread",
+      "english": "Fruit Loaf",
+      "chinese": "水果面包"
+    },
+    "Carrot Cakes::胡萝卜蛋糕": {
+      "topic": "Carrot cake",
+      "english": "Carrot Cakes",
+      "chinese": "胡萝卜蛋糕"
+    },
+    "Pikelets::澳式小煎饼": {
+      "topic": "Pancake",
+      "english": "Pikelets",
+      "chinese": "澳式小煎饼"
+    },
+    "Mince Pies::果馅小派": {
+      "topic": "Mince pie",
+      "english": "Mince Pies",
+      "chinese": "果馅小派"
+    },
+    "Sourdough::酸面包": {
+      "topic": "Sourdough",
+      "english": "Sourdough",
+      "chinese": "酸面包"
+    },
+    "Baguette::法棍面包": {
+      "topic": "Baguette",
+      "english": "Baguette",
+      "chinese": "法棍面包"
+    },
+    "Ciabatta::夏巴塔面包": {
+      "topic": "Ciabatta",
+      "english": "Ciabatta",
+      "chinese": "夏巴塔面包"
+    },
+    "Brioche::布里欧修面包": {
+      "topic": "Brioche",
+      "english": "Brioche",
+      "chinese": "布里欧修面包"
+    },
+    "Bagels::贝果": {
+      "topic": "Bagel",
+      "english": "Bagels",
+      "chinese": "贝果"
+    },
+    "English Muffins::英式松饼": {
+      "topic": "English muffin",
+      "english": "English Muffins",
+      "chinese": "英式松饼"
+    },
+    "Crumpet::英式酵母饼": {
+      "topic": "Crumpet",
+      "english": "Crumpet",
+      "chinese": "英式酵母饼"
+    },
+    "Pancakes::煎饼": {
+      "topic": "Pancake",
+      "english": "Pancakes",
+      "chinese": "煎饼"
+    },
+    "Pikelets::小煎饼": {
+      "topic": "Pancake",
+      "english": "Pikelets",
+      "chinese": "小煎饼"
+    },
+    "Croissants::可颂": {
+      "topic": "Croissant",
+      "english": "Croissants",
+      "chinese": "可颂"
+    },
+    "Muffins::玛芬蛋糕": {
+      "topic": "Muffin",
+      "english": "Muffins",
+      "chinese": "玛芬蛋糕"
+    },
+    "Scones::司康": {
+      "topic": "Scone",
+      "english": "Scones",
+      "chinese": "司康"
+    },
+    "Brownies::布朗尼": {
+      "topic": "Chocolate brownie",
+      "english": "Brownies",
+      "chinese": "布朗尼"
+    },
+    "Cupcakes::纸杯蛋糕": {
+      "topic": "Cupcake",
+      "english": "Cupcakes",
+      "chinese": "纸杯蛋糕"
+    },
+    "Cheesecake::芝士蛋糕": {
+      "topic": "Cheesecake",
+      "english": "Cheesecake",
+      "chinese": "芝士蛋糕"
+    },
+    "Banana Bread::香蕉蛋糕": {
+      "topic": "Banana bread",
+      "english": "Banana Bread",
+      "chinese": "香蕉蛋糕"
+    },
+    "Fruit Loaf::果干面包": {
+      "topic": "Raisin bread",
+      "english": "Fruit Loaf",
+      "chinese": "果干面包"
+    },
+    "Flatbread::扁面包": {
+      "topic": "Flatbread",
+      "english": "Flatbread",
+      "chinese": "扁面包"
+    },
+    "Pita::皮塔饼": {
+      "topic": "Pita",
+      "english": "Pita",
+      "chinese": "皮塔饼"
+    },
+    "Wraps::卷饼皮": {
+      "topic": "Wrap (food)",
+      "english": "Wraps",
+      "chinese": "卷饼皮"
+    },
+    "Bread Rolls::小面包": {
+      "topic": "Bread roll",
+      "english": "Bread Rolls",
+      "chinese": "小面包"
+    },
+    "Pizza Bases::披萨饼底": {
+      "topic": "Pizza dough",
+      "english": "Pizza Bases",
+      "chinese": "披萨饼底"
+    },
+    "Custard Tarts::蛋奶挞": {
+      "topic": "Custard tart",
+      "english": "Custard Tarts",
+      "chinese": "蛋奶挞"
+    }
+  },
+  "deli": {
+    "Chicken Breast::鸡胸肉": {
+      "topic": "Chicken breast",
+      "english": "Chicken Breast",
+      "chinese": "鸡胸肉"
+    },
+    "Brie::布里奶酪": {
+      "topic": "Brie",
+      "english": "Brie",
+      "chinese": "布里奶酪"
+    },
+    "Cheddar Cheese::切达奶酪": {
+      "topic": "Cheddar cheese",
+      "english": "Cheddar Cheese",
+      "chinese": "切达奶酪"
+    },
+    "Prosciutto::意式生火腿": {
+      "topic": "Prosciutto",
+      "english": "Prosciutto",
+      "chinese": "意式生火腿"
+    },
+    "Leg Ham::后腿火腿": {
+      "topic": "Ham",
+      "english": "Leg Ham",
+      "chinese": "后腿火腿"
+    },
+    "Salmon::三文鱼": {
+      "topic": "Salmon as food",
+      "english": "Salmon",
+      "chinese": "三文鱼"
+    },
+    "Prawns::虾": {
+      "topic": "Shrimp and prawn as food",
+      "english": "Prawns",
+      "chinese": "虾"
+    },
+    "Smoked Cheese::烟熏奶酪": {
+      "topic": "Smoked cheese",
+      "english": "Smoked Cheese",
+      "chinese": "烟熏奶酪"
+    },
+    "Salami::萨拉米香肠": {
+      "topic": "Salami",
+      "english": "Salami",
+      "chinese": "萨拉米香肠"
+    },
+    "Bacon::培根": {
+      "topic": "Bacon",
+      "english": "Bacon",
+      "chinese": "培根"
+    },
+    "Roast Beef::烤牛肉": {
+      "topic": "Roast beef",
+      "english": "Roast Beef",
+      "chinese": "烤牛肉"
+    },
+    "Twiggy Sticks::细肉肠": {
+      "topic": "Kabanos",
+      "english": "Twiggy Sticks",
+      "chinese": "细肉肠"
+    },
+    "Chorizo::西班牙辣香肠": {
+      "topic": "Chorizo",
+      "english": "Chorizo",
+      "chinese": "西班牙辣香肠"
+    },
+    "Basa Fillets::巴沙鱼片": {
+      "topic": "Basa fish",
+      "english": "Basa Fillets",
+      "chinese": "巴沙鱼片"
+    },
+    "Silverside::腌制牛后腿肉": {
+      "topic": "Silverside (beef)",
+      "english": "Silverside",
+      "chinese": "腌制牛后腿肉"
+    },
+    "Pastrami::香料腌熏肉": {
+      "topic": "Pastrami",
+      "english": "Pastrami",
+      "chinese": "香料腌熏肉"
+    },
+    "Cheese Block::块状奶酪": {
+      "topic": "Cheese",
+      "english": "Cheese Block",
+      "chinese": "块状奶酪"
+    },
+    "Mortadella::意式大肉肠": {
+      "topic": "Mortadella",
+      "english": "Mortadella",
+      "chinese": "意式大肉肠"
+    },
+    "Havarti::哈瓦蒂奶酪": {
+      "topic": "Havarti",
+      "english": "Havarti",
+      "chinese": "哈瓦蒂奶酪"
+    },
+    "Cream Cheese::奶油奶酪": {
+      "topic": "Cream cheese",
+      "english": "Cream Cheese",
+      "chinese": "奶油奶酪"
+    },
+    "Mortadella::意式熟香肠": {
+      "topic": "Mortadella",
+      "english": "Mortadella",
+      "chinese": "意式熟香肠"
+    },
+    "Pancetta::意式腌猪腹肉": {
+      "topic": "Pancetta",
+      "english": "Pancetta",
+      "chinese": "意式腌猪腹肉"
+    },
+    "Pastrami::烟熏腌牛肉": {
+      "topic": "Pastrami",
+      "english": "Pastrami",
+      "chinese": "烟熏腌牛肉"
+    },
+    "Pepperoni::意式辣香肠": {
+      "topic": "Pepperoni",
+      "english": "Pepperoni",
+      "chinese": "意式辣香肠"
+    },
+    "Olives::橄榄": {
+      "topic": "Olive",
+      "english": "Olives",
+      "chinese": "橄榄"
+    },
+    "Turkey Breast::火鸡胸肉": {
+      "topic": "Turkey meat",
+      "english": "Turkey Breast",
+      "chinese": "火鸡胸肉"
+    }
+  },
+  "pantry": {
+    "Choc Chips::巧克力豆": {
+      "topic": "Chocolate chip",
+      "english": "Choc Chips",
+      "chinese": "巧克力豆"
+    },
+    "Chocolate Spread::巧克力酱": {
+      "topic": "Chocolate spread",
+      "english": "Chocolate Spread",
+      "chinese": "巧克力酱"
+    },
+    "Brownie Mix::布朗尼预拌粉": {
+      "topic": "Brownie mix",
+      "english": "Brownie Mix",
+      "chinese": "布朗尼预拌粉"
+    },
+    "Seasoning::调味料": {
+      "topic": "Seasoning",
+      "english": "Seasoning",
+      "chinese": "调味料"
+    },
+    "Taco Kit::塔可料理套装": {
+      "topic": "Taco",
+      "english": "Taco Kit",
+      "chinese": "塔可料理套装"
+    },
+    "Pasta Sauce::意面酱": {
+      "topic": "Tomato sauce",
+      "english": "Pasta Sauce",
+      "chinese": "意面酱"
+    },
+    "Tortilla Wraps::墨西哥薄饼": {
+      "topic": "Wrap (food)",
+      "english": "Tortilla Wraps",
+      "chinese": "墨西哥薄饼"
+    },
+    "Soup::汤": {
+      "topic": "Soup",
+      "english": "Soup",
+      "chinese": "汤"
+    },
+    "Laksa Soup::叻沙汤": {
+      "topic": "Laksa",
+      "english": "Laksa Soup",
+      "chinese": "叻沙汤"
+    },
+    "Croutons::面包丁": {
+      "topic": "Crouton",
+      "english": "Croutons",
+      "chinese": "面包丁"
+    },
+    "Mayonnaise::蛋黄酱": {
+      "topic": "Mayonnaise",
+      "english": "Mayonnaise",
+      "chinese": "蛋黄酱"
+    },
+    "Peanut Butter::花生酱": {
+      "topic": "Peanut butter",
+      "english": "Peanut Butter",
+      "chinese": "花生酱"
+    },
+    "Baking Chips::烘焙巧克力豆": {
+      "topic": "Chocolate chip",
+      "english": "Baking Chips",
+      "chinese": "烘焙巧克力豆"
+    },
+    "Instant Coffee::速溶咖啡": {
+      "topic": "Instant coffee",
+      "english": "Instant Coffee",
+      "chinese": "速溶咖啡"
+    },
+    "Sauce::调味酱": {
+      "topic": "Sauce",
+      "english": "Sauce",
+      "chinese": "调味酱"
+    },
+    "Beetroot::甜菜根": {
+      "topic": "Beetroot",
+      "english": "Beetroot",
+      "chinese": "甜菜根"
+    },
+    "Pudding::布丁": {
+      "topic": "Pudding",
+      "english": "Pudding",
+      "chinese": "布丁"
+    },
+    "Spice Mix::混合香料": {
+      "topic": "Spice mix",
+      "english": "Spice Mix",
+      "chinese": "混合香料"
+    },
+    "Instant Noodles::方便面": {
+      "topic": "Instant noodle",
+      "english": "Instant Noodles",
+      "chinese": "方便面"
+    },
+    "Rice::米饭": {
+      "topic": "Cooked rice",
+      "english": "Rice",
+      "chinese": "米饭"
+    },
+    "Olive Oil::橄榄油": {
+      "topic": "Olive oil",
+      "english": "Olive Oil",
+      "chinese": "橄榄油"
+    },
+    "Vegetable Oil::植物油": {
+      "topic": "Vegetable oil",
+      "english": "Vegetable Oil",
+      "chinese": "植物油"
+    },
+    "Canola Oil::菜籽油": {
+      "topic": "Canola oil",
+      "english": "Canola Oil",
+      "chinese": "菜籽油"
+    },
+    "Sunflower Oil::葵花籽油": {
+      "topic": "Sunflower oil",
+      "english": "Sunflower Oil",
+      "chinese": "葵花籽油"
+    },
+    "Sesame Oil::芝麻油": {
+      "topic": "Sesame oil",
+      "english": "Sesame Oil",
+      "chinese": "芝麻油"
+    },
+    "Coconut Oil::椰子油": {
+      "topic": "Coconut oil",
+      "english": "Coconut Oil",
+      "chinese": "椰子油"
+    },
+    "Vinegar::醋": {
+      "topic": "Vinegar",
+      "english": "Vinegar",
+      "chinese": "醋"
+    },
+    "Balsamic Vinegar::意大利香醋": {
+      "topic": "Balsamic vinegar",
+      "english": "Balsamic Vinegar",
+      "chinese": "意大利香醋"
+    },
+    "Apple Cider Vinegar::苹果醋": {
+      "topic": "Apple cider vinegar",
+      "english": "Apple Cider Vinegar",
+      "chinese": "苹果醋"
+    },
+    "Soy Sauce::酱油": {
+      "topic": "Soy sauce",
+      "english": "Soy Sauce",
+      "chinese": "酱油"
+    },
+    "Oyster Sauce::蚝油": {
+      "topic": "Oyster sauce",
+      "english": "Oyster Sauce",
+      "chinese": "蚝油"
+    },
+    "Fish Sauce::鱼露": {
+      "topic": "Fish sauce",
+      "english": "Fish Sauce",
+      "chinese": "鱼露"
+    },
+    "Worcestershire Sauce::伍斯特酱": {
+      "topic": "Worcestershire sauce",
+      "english": "Worcestershire Sauce",
+      "chinese": "伍斯特酱"
+    },
+    "Tomato Sauce::番茄调味酱": {
+      "topic": "Tomato sauce",
+      "english": "Tomato Sauce",
+      "chinese": "番茄调味酱"
+    },
+    "Barbecue Sauce::烧烤酱": {
+      "topic": "Barbecue sauce",
+      "english": "Barbecue Sauce",
+      "chinese": "烧烤酱"
+    },
+    "Sweet Chilli Sauce::甜辣酱": {
+      "topic": "Sweet chilli sauce",
+      "english": "Sweet Chilli Sauce",
+      "chinese": "甜辣酱"
+    },
+    "Mustard::芥末酱": {
+      "topic": "Mustard (condiment)",
+      "english": "Mustard",
+      "chinese": "芥末酱"
+    },
+    "Relish::碎蔬菜调味酱": {
+      "topic": "Relish",
+      "english": "Relish",
+      "chinese": "碎蔬菜调味酱"
+    },
+    "Chutney::酸甜果蔬酱": {
+      "topic": "Chutney",
+      "english": "Chutney",
+      "chinese": "酸甜果蔬酱"
+    },
+    "Pickles::腌菜": {
+      "topic": "Pickled cucumber",
+      "english": "Pickles",
+      "chinese": "腌菜"
+    },
+    "Gherkins::酸黄瓜": {
+      "topic": "Pickled cucumber",
+      "english": "Gherkins",
+      "chinese": "酸黄瓜"
+    },
+    "Capers::刺山柑花蕾": {
+      "topic": "Caper",
+      "english": "Capers",
+      "chinese": "刺山柑花蕾"
+    },
+    "Sauerkraut::德式酸菜": {
+      "topic": "Sauerkraut",
+      "english": "Sauerkraut",
+      "chinese": "德式酸菜"
+    },
+    "Tomato Paste::浓缩番茄膏": {
+      "topic": "Tomato paste",
+      "english": "Tomato Paste",
+      "chinese": "浓缩番茄膏"
+    },
+    "Curry Paste::咖喱酱": {
+      "topic": "Curry paste",
+      "english": "Curry Paste",
+      "chinese": "咖喱酱"
+    },
+    "Curry Powder::咖喱粉": {
+      "topic": "Curry powder",
+      "english": "Curry Powder",
+      "chinese": "咖喱粉"
+    },
+    "Gravy::肉汁酱": {
+      "topic": "Gravy",
+      "english": "Gravy",
+      "chinese": "肉汁酱"
+    },
+    "Stock::高汤": {
+      "topic": "Stock",
+      "english": "Stock",
+      "chinese": "高汤"
+    },
+    "Bone Broth::骨汤": {
+      "topic": "Bone broth",
+      "english": "Bone Broth",
+      "chinese": "骨汤"
+    },
+    "Baked Beans::茄汁焗豆": {
+      "topic": "Baked beans",
+      "english": "Baked Beans",
+      "chinese": "茄汁焗豆"
+    },
+    "Chickpeas::鹰嘴豆": {
+      "topic": "Chickpea",
+      "english": "Chickpeas",
+      "chinese": "鹰嘴豆"
+    },
+    "Lentils::扁豆": {
+      "topic": "Lentil",
+      "english": "Lentils",
+      "chinese": "扁豆"
+    },
+    "Kidney Beans::红腰豆": {
+      "topic": "Kidney bean",
+      "english": "Kidney Beans",
+      "chinese": "红腰豆"
+    },
+    "Black Beans::黑豆": {
+      "topic": "Black turtle bean",
+      "english": "Black Beans",
+      "chinese": "黑豆"
+    },
+    "Cannellini Beans::白腰豆": {
+      "topic": "White bean",
+      "english": "Cannellini Beans",
+      "chinese": "白腰豆"
+    },
+    "Butter Beans::利马豆": {
+      "topic": "Lima bean",
+      "english": "Butter Beans",
+      "chinese": "利马豆"
+    },
+    "Split Peas::去皮豌豆瓣": {
+      "topic": "Split pea",
+      "english": "Split Peas",
+      "chinese": "去皮豌豆瓣"
+    },
+    "Rice::大米": {
+      "topic": "Rice",
+      "english": "Rice",
+      "chinese": "大米"
+    },
+    "Basmati Rice::印度香米": {
+      "topic": "Basmati",
+      "english": "Basmati Rice",
+      "chinese": "印度香米"
+    },
+    "Jasmine Rice::茉莉香米": {
+      "topic": "Jasmine rice",
+      "english": "Jasmine Rice",
+      "chinese": "茉莉香米"
+    },
+    "Brown Rice::糙米": {
+      "topic": "Brown rice",
+      "english": "Brown Rice",
+      "chinese": "糙米"
+    },
+    "Arborio Rice::意式烩饭米": {
+      "topic": "Arborio rice",
+      "english": "Arborio Rice",
+      "chinese": "意式烩饭米"
+    },
+    "Quinoa::藜麦": {
+      "topic": "Quinoa",
+      "english": "Quinoa",
+      "chinese": "藜麦"
+    },
+    "Couscous::库斯库斯米": {
+      "topic": "Couscous",
+      "english": "Couscous",
+      "chinese": "库斯库斯米"
+    },
+    "Polenta::玉米糁": {
+      "topic": "Polenta",
+      "english": "Polenta",
+      "chinese": "玉米糁"
+    },
+    "Spaghetti::意大利长直面": {
+      "topic": "Spaghetti",
+      "english": "Spaghetti",
+      "chinese": "意大利长直面"
+    },
+    "Penne::通心斜管面": {
+      "topic": "Penne",
+      "english": "Penne",
+      "chinese": "通心斜管面"
+    },
+    "Fettuccine::意式宽面": {
+      "topic": "Fettuccine",
+      "english": "Fettuccine",
+      "chinese": "意式宽面"
+    },
+    "Fusilli::螺旋意面": {
+      "topic": "Fusilli",
+      "english": "Fusilli",
+      "chinese": "螺旋意面"
+    },
+    "Macaroni::通心粉": {
+      "topic": "Macaroni",
+      "english": "Macaroni",
+      "chinese": "通心粉"
+    },
+    "Linguine::意式扁细面": {
+      "topic": "Linguine",
+      "english": "Linguine",
+      "chinese": "意式扁细面"
+    },
+    "Rigatoni::粗管意面": {
+      "topic": "Rigatoni",
+      "english": "Rigatoni",
+      "chinese": "粗管意面"
+    },
+    "Lasagne Sheets::千层面片": {
+      "topic": "Lasagne sheets",
+      "english": "Lasagne Sheets",
+      "chinese": "千层面片"
+    },
+    "Rice Noodles::米粉": {
+      "topic": "Rice noodles",
+      "english": "Rice Noodles",
+      "chinese": "米粉"
+    },
+    "Rolled Oats::燕麦片": {
+      "topic": "Rolled oats",
+      "english": "Rolled Oats",
+      "chinese": "燕麦片"
+    },
+    "Porridge::燕麦粥": {
+      "topic": "Porridge",
+      "english": "Porridge",
+      "chinese": "燕麦粥"
+    },
+    "Muesli::混合麦片": {
+      "topic": "Muesli",
+      "english": "Muesli",
+      "chinese": "混合麦片"
+    },
+    "Granola::烘烤麦片": {
+      "topic": "Granola",
+      "english": "Granola",
+      "chinese": "烘烤麦片"
+    },
+    "Corn Flakes::玉米片": {
+      "topic": "Corn flakes",
+      "english": "Corn Flakes",
+      "chinese": "玉米片"
+    },
+    "Bran::麦麸": {
+      "topic": "Bran",
+      "english": "Bran",
+      "chinese": "麦麸"
+    },
+    "Honey::蜂蜜": {
+      "topic": "Honey",
+      "english": "Honey",
+      "chinese": "蜂蜜"
+    },
+    "Jam::果酱": {
+      "topic": "Jam",
+      "english": "Jam",
+      "chinese": "果酱"
+    },
+    "Marmalade::柑橘果酱": {
+      "topic": "Marmalade",
+      "english": "Marmalade",
+      "chinese": "柑橘果酱"
+    },
+    "Hazelnut Spread::榛子酱": {
+      "topic": "Hazelnut spread",
+      "english": "Hazelnut Spread",
+      "chinese": "榛子酱"
+    },
+    "Maple Syrup::枫糖浆": {
+      "topic": "Maple syrup",
+      "english": "Maple Syrup",
+      "chinese": "枫糖浆"
+    },
+    "Golden Syrup::金黄糖浆": {
+      "topic": "Golden syrup",
+      "english": "Golden Syrup",
+      "chinese": "金黄糖浆"
+    },
+    "Molasses::糖蜜": {
+      "topic": "Molasses",
+      "english": "Molasses",
+      "chinese": "糖蜜"
+    },
+    "Plain Flour::中筋面粉": {
+      "topic": "Flour",
+      "english": "Plain Flour",
+      "chinese": "中筋面粉"
+    },
+    "Self Raising Flour::自发粉": {
+      "topic": "Self-raising flour",
+      "english": "Self Raising Flour",
+      "chinese": "自发粉"
+    },
+    "Cornflour::玉米淀粉": {
+      "topic": "Corn starch",
+      "english": "Cornflour",
+      "chinese": "玉米淀粉"
+    },
+    "Baking Powder::泡打粉": {
+      "topic": "Baking powder",
+      "english": "Baking Powder",
+      "chinese": "泡打粉"
+    },
+    "Bicarbonate Soda::小苏打": {
+      "topic": "Sodium bicarbonate",
+      "english": "Bicarbonate Soda",
+      "chinese": "小苏打"
+    },
+    "Yeast::酵母": {
+      "topic": "Yeast",
+      "english": "Yeast",
+      "chinese": "酵母"
+    },
+    "Caster Sugar::细砂糖": {
+      "topic": "Sugar",
+      "english": "Caster Sugar",
+      "chinese": "细砂糖"
+    },
+    "Icing Sugar::糖粉": {
+      "topic": "Powdered sugar",
+      "english": "Icing Sugar",
+      "chinese": "糖粉"
+    },
+    "Brown Sugar::红糖": {
+      "topic": "Brown sugar",
+      "english": "Brown Sugar",
+      "chinese": "红糖"
+    },
+    "Cocoa::可可粉": {
+      "topic": "Cocoa powder",
+      "english": "Cocoa",
+      "chinese": "可可粉"
+    },
+    "Vanilla Extract::香草精": {
+      "topic": "Vanilla extract",
+      "english": "Vanilla Extract",
+      "chinese": "香草精"
+    },
+    "Gelatine::明胶": {
+      "topic": "Gelatin",
+      "english": "Gelatine",
+      "chinese": "明胶"
+    },
+    "Desiccated Coconut::椰蓉": {
+      "topic": "Coconut",
+      "english": "Desiccated Coconut",
+      "chinese": "椰蓉"
+    },
+    "Sultanas::浅色葡萄干": {
+      "topic": "Sultana (grape)",
+      "english": "Sultanas",
+      "chinese": "浅色葡萄干"
+    },
+    "Raisins::葡萄干": {
+      "topic": "Raisin",
+      "english": "Raisins",
+      "chinese": "葡萄干"
+    },
+    "Cinnamon::肉桂": {
+      "topic": "Cinnamon",
+      "english": "Cinnamon",
+      "chinese": "肉桂"
+    },
+    "Cumin::孜然": {
+      "topic": "Cumin",
+      "english": "Cumin",
+      "chinese": "孜然"
+    },
+    "Turmeric::姜黄": {
+      "topic": "Turmeric",
+      "english": "Turmeric",
+      "chinese": "姜黄"
+    },
+    "Paprika::红椒粉": {
+      "topic": "Paprika",
+      "english": "Paprika",
+      "chinese": "红椒粉"
+    },
+    "Nutmeg::肉豆蔻": {
+      "topic": "Nutmeg",
+      "english": "Nutmeg",
+      "chinese": "肉豆蔻"
+    },
+    "Cardamom::小豆蔻": {
+      "topic": "Cardamom",
+      "english": "Cardamom",
+      "chinese": "小豆蔻"
+    },
+    "Cloves::丁香": {
+      "topic": "Clove",
+      "english": "Cloves",
+      "chinese": "丁香"
+    },
+    "Sesame Seeds::芝麻": {
+      "topic": "Sesame",
+      "english": "Sesame Seeds",
+      "chinese": "芝麻"
+    },
+    "Chia Seeds::奇亚籽": {
+      "topic": "Chia seed",
+      "english": "Chia Seeds",
+      "chinese": "奇亚籽"
+    },
+    "Peppercorns::胡椒粒": {
+      "topic": "Black pepper",
+      "english": "Peppercorns",
+      "chinese": "胡椒粒"
+    },
+    "Sea Salt::海盐": {
+      "topic": "Sea salt",
+      "english": "Sea Salt",
+      "chinese": "海盐"
+    },
+    "Sardines::沙丁鱼": {
+      "topic": "Sardine",
+      "english": "Sardines",
+      "chinese": "沙丁鱼"
+    },
+    "Mackerel::鲭鱼": {
+      "topic": "Mackerel",
+      "english": "Mackerel",
+      "chinese": "鲭鱼"
+    },
+    "Tuna::金枪鱼": {
+      "topic": "Tuna",
+      "english": "Tuna",
+      "chinese": "金枪鱼"
+    },
+    "Salmon::三文鱼": {
+      "topic": "Salmon as food",
+      "english": "Salmon",
+      "chinese": "三文鱼"
+    }
+  },
+  "chips-chocolates-snacks": {
+    "Chocolate::巧克力": {
+      "topic": "Chocolate",
+      "english": "Chocolate",
+      "chinese": "巧克力"
+    },
+    "Potato Chips::薯片": {
+      "topic": "Potato chip",
+      "english": "Potato Chips",
+      "chinese": "薯片"
+    },
+    "Crackers::薄脆饼干": {
+      "topic": "Cracker (food)",
+      "english": "Crackers",
+      "chinese": "薄脆饼干"
+    },
+    "Snack Crackers::咸味薄脆饼干": {
+      "topic": "Cracker (food)",
+      "english": "Snack Crackers",
+      "chinese": "咸味薄脆饼干"
+    },
+    "Wafer Sticks::威化棒": {
+      "topic": "Wafer",
+      "english": "Wafer Sticks",
+      "chinese": "威化棒"
+    },
+    "Biscuits::饼干": {
+      "topic": "Biscuits",
+      "english": "Biscuits",
+      "chinese": "饼干"
+    },
+    "Cookies::曲奇饼干": {
+      "topic": "Cookie",
+      "english": "Cookies",
+      "chinese": "曲奇饼干"
+    },
+    "Cheese Snacks::奶酪味零食": {
+      "topic": "Cheese puffs",
+      "english": "Cheese Snacks",
+      "chinese": "奶酪味零食"
+    },
+    "Chewy Lollies::耐嚼糖果": {
+      "topic": "Gummy candy",
+      "english": "Chewy Lollies",
+      "chinese": "耐嚼糖果"
+    },
+    "Popcorn::爆米花": {
+      "topic": "Popcorn",
+      "english": "Popcorn",
+      "chinese": "爆米花"
+    },
+    "Rice Cakes::米饼": {
+      "topic": "Rice cake",
+      "english": "Rice Cakes",
+      "chinese": "米饼"
+    },
+    "Bars::谷物棒／条状零食": {
+      "topic": "Chocolate bar",
+      "english": "Bars",
+      "chinese": "谷物棒／条状零食"
+    },
+    "Caramel Nougat::焦糖牛轧糖": {
+      "topic": "Nougat",
+      "english": "Caramel Nougat",
+      "chinese": "焦糖牛轧糖"
+    },
+    "Lollies::糖果": {
+      "topic": "Candy",
+      "english": "Lollies",
+      "chinese": "糖果"
+    },
+    "Pretzels::椒盐脆饼": {
+      "topic": "Pretzel",
+      "english": "Pretzels",
+      "chinese": "椒盐脆饼"
+    },
+    "Rice Crackers::米饼": {
+      "topic": "Rice cracker",
+      "english": "Rice Crackers",
+      "chinese": "米饼"
+    },
+    "Corn Chips::玉米片": {
+      "topic": "Tortilla chip",
+      "english": "Corn Chips",
+      "chinese": "玉米片"
+    },
+    "Tortilla Chips::玉米脆片": {
+      "topic": "Tortilla chip",
+      "english": "Tortilla Chips",
+      "chinese": "玉米脆片"
+    },
+    "Crackers::苏打脆饼": {
+      "topic": "Cracker (food)",
+      "english": "Crackers",
+      "chinese": "苏打脆饼"
+    },
+    "Wafer::威化饼": {
+      "topic": "Wafer",
+      "english": "Wafer",
+      "chinese": "威化饼"
+    },
+    "Shortbread::黄油酥饼": {
+      "topic": "Shortbread",
+      "english": "Shortbread",
+      "chinese": "黄油酥饼"
+    },
+    "Marshmallows::棉花糖": {
+      "topic": "Marshmallow",
+      "english": "Marshmallows",
+      "chinese": "棉花糖"
+    },
+    "Liquorice::甘草糖": {
+      "topic": "Liquorice",
+      "english": "Liquorice",
+      "chinese": "甘草糖"
+    },
+    "Jelly Beans::软糖豆": {
+      "topic": "Jelly bean",
+      "english": "Jelly Beans",
+      "chinese": "软糖豆"
+    },
+    "Gummy::软糖": {
+      "topic": "Gummy candy",
+      "english": "Gummy",
+      "chinese": "软糖"
+    },
+    "Toffee::太妃糖": {
+      "topic": "Toffee",
+      "english": "Toffee",
+      "chinese": "太妃糖"
+    },
+    "Fudge::软糖块": {
+      "topic": "Fudge",
+      "english": "Fudge",
+      "chinese": "软糖块"
+    },
+    "Nougat::牛轧糖": {
+      "topic": "Nougat",
+      "english": "Nougat",
+      "chinese": "牛轧糖"
+    },
+    "Muesli Bar::麦片棒": {
+      "topic": "Granola bar",
+      "english": "Muesli Bar",
+      "chinese": "麦片棒"
+    },
+    "Trail Mix::什锦坚果果干": {
+      "topic": "Trail mix",
+      "english": "Trail Mix",
+      "chinese": "什锦坚果果干"
+    }
+  },
+  "international-foods": {
+    "Thai Green Curry::泰式绿咖喱": {
+      "topic": "Green curry",
+      "english": "Thai Green Curry",
+      "chinese": "泰式绿咖喱"
+    },
+    "Spring Roll::春卷": {
+      "topic": "Spring roll",
+      "english": "Spring Roll",
+      "chinese": "春卷"
+    },
+    "Stir Fry Meal Base::炒菜调味酱底": {
+      "topic": "Stir frying",
+      "english": "Stir Fry Meal Base",
+      "chinese": "炒菜调味酱底"
+    },
+    "Fried Rice::炒饭": {
+      "topic": "Fried rice",
+      "english": "Fried Rice",
+      "chinese": "炒饭"
+    },
+    "Thai Red Chicken Curry::泰式红咖喱鸡": {
+      "topic": "Red curry",
+      "english": "Thai Red Chicken Curry",
+      "chinese": "泰式红咖喱鸡"
+    },
+    "Singapore Noodle::新加坡炒米粉": {
+      "topic": "Singapore-style noodles",
+      "english": "Singapore Noodle",
+      "chinese": "新加坡炒米粉"
+    },
+    "Massaman Curry::玛莎曼咖喱": {
+      "topic": "Massaman curry",
+      "english": "Massaman Curry",
+      "chinese": "玛莎曼咖喱"
+    },
+    "Sweet & Sour Chicken::糖醋鸡": {
+      "topic": "Sweet & sour chicken",
+      "english": "Sweet & Sour Chicken",
+      "chinese": "糖醋鸡"
+    },
+    "Kung Pao Chicken::宫保鸡丁": {
+      "topic": "Kung pao chicken",
+      "english": "Kung Pao Chicken",
+      "chinese": "宫保鸡丁"
+    },
+    "Chicken Satay::沙爹鸡肉": {
+      "topic": "Chicken satay",
+      "english": "Chicken Satay",
+      "chinese": "沙爹鸡肉"
+    },
+    "Gua Bao Bun::刈包皮": {
+      "topic": "Guabao",
+      "english": "Gua Bao Bun",
+      "chinese": "刈包皮"
+    },
+    "Peking Duck Pastry::北京烤鸭饼皮": {
+      "topic": "Peking duck",
+      "english": "Peking Duck Pastry",
+      "chinese": "北京烤鸭饼皮"
+    },
+    "Gyoza::日式煎饺": {
+      "topic": "Jiaozi",
+      "english": "Gyoza",
+      "chinese": "日式煎饺"
+    },
+    "Udon Noodles::乌冬面": {
+      "topic": "Udon",
+      "english": "Udon Noodles",
+      "chinese": "乌冬面"
+    },
+    "Dumpling::饺子": {
+      "topic": "Dumpling",
+      "english": "Dumpling",
+      "chinese": "饺子"
+    },
+    "Hargow Dumplings::虾饺": {
+      "topic": "Har gow",
+      "english": "Hargow Dumplings",
+      "chinese": "虾饺"
+    },
+    "Wontons::馄饨": {
+      "topic": "Wonton",
+      "english": "Wontons",
+      "chinese": "馄饨"
+    },
+    "Pork Bun::猪肉包": {
+      "topic": "Baozi",
+      "english": "Pork Bun",
+      "chinese": "猪肉包"
+    },
+    "Soup Dumplings::小笼汤包": {
+      "topic": "Xiaolongbao",
+      "english": "Soup Dumplings",
+      "chinese": "小笼汤包"
+    },
+    "Miso Soup::味噌汤": {
+      "topic": "Miso soup",
+      "english": "Miso Soup",
+      "chinese": "味噌汤"
+    },
+    "Coconut Cream::椰浆": {
+      "topic": "Coconut cream",
+      "english": "Coconut Cream",
+      "chinese": "椰浆"
+    },
+    "Coconut Milk::椰奶": {
+      "topic": "Coconut milk",
+      "english": "Coconut Milk",
+      "chinese": "椰奶"
+    },
+    "Rice Paper::米纸": {
+      "topic": "Rice paper",
+      "english": "Rice Paper",
+      "chinese": "米纸"
+    },
+    "Nori::海苔": {
+      "topic": "Nori",
+      "english": "Nori",
+      "chinese": "海苔"
+    },
+    "Seaweed::海藻": {
+      "topic": "Edible seaweed",
+      "english": "Seaweed",
+      "chinese": "海藻"
+    },
+    "Miso::味噌": {
+      "topic": "Miso",
+      "english": "Miso",
+      "chinese": "味噌"
+    },
+    "Wasabi::日式山葵酱": {
+      "topic": "Wasabi",
+      "english": "Wasabi",
+      "chinese": "日式山葵酱"
+    },
+    "Sushi Rice::寿司米": {
+      "topic": "Japanese short-grain rice",
+      "english": "Sushi Rice",
+      "chinese": "寿司米"
+    },
+    "Udon::乌冬面": {
+      "topic": "Udon",
+      "english": "Udon",
+      "chinese": "乌冬面"
+    },
+    "Soba::荞麦面": {
+      "topic": "Soba",
+      "english": "Soba",
+      "chinese": "荞麦面"
+    },
+    "Ramen::拉面": {
+      "topic": "Ramen",
+      "english": "Ramen",
+      "chinese": "拉面"
+    },
+    "Kimchi::韩式泡菜": {
+      "topic": "Kimchi",
+      "english": "Kimchi",
+      "chinese": "韩式泡菜"
+    },
+    "Gochujang::韩式辣椒酱": {
+      "topic": "Gochujang",
+      "english": "Gochujang",
+      "chinese": "韩式辣椒酱"
+    },
+    "Sriracha::是拉差辣椒酱": {
+      "topic": "Sriracha",
+      "english": "Sriracha",
+      "chinese": "是拉差辣椒酱"
+    },
+    "Hoisin Sauce::海鲜酱": {
+      "topic": "Hoisin sauce",
+      "english": "Hoisin Sauce",
+      "chinese": "海鲜酱"
+    },
+    "Satay Sauce::沙爹酱": {
+      "topic": "Satay sauce",
+      "english": "Satay Sauce",
+      "chinese": "沙爹酱"
+    },
+    "Tahini::芝麻酱": {
+      "topic": "Tahini",
+      "english": "Tahini",
+      "chinese": "芝麻酱"
+    },
+    "Harissa::北非辣椒酱": {
+      "topic": "Harissa",
+      "english": "Harissa",
+      "chinese": "北非辣椒酱"
+    },
+    "Curry Paste::咖喱酱": {
+      "topic": "Curry paste",
+      "english": "Curry Paste",
+      "chinese": "咖喱酱"
+    },
+    "Tamarind::罗望子": {
+      "topic": "Tamarind",
+      "english": "Tamarind",
+      "chinese": "罗望子"
+    },
+    "Ghee::酥油": {
+      "topic": "Ghee",
+      "english": "Ghee",
+      "chinese": "酥油"
+    },
+    "Pappadums::印度脆饼": {
+      "topic": "Papadam",
+      "english": "Pappadums",
+      "chinese": "印度脆饼"
+    },
+    "Taco Shells::墨西哥玉米脆饼壳": {
+      "topic": "Taco",
+      "english": "Taco Shells",
+      "chinese": "墨西哥玉米脆饼壳"
+    }
+  },
+  "health-dietary": {
+    "Yogurt::酸奶": {
+      "topic": "Yogurt",
+      "english": "Yogurt",
+      "chinese": "酸奶"
+    },
+    "Rice Rusk::米制磨牙饼": {
+      "topic": "Rusk",
+      "english": "Rice Rusk",
+      "chinese": "米制磨牙饼"
+    },
+    "Collagen::胶原蛋白": {
+      "topic": "Collagen supplement",
+      "english": "Collagen",
+      "chinese": "胶原蛋白"
+    },
+    "Pressed Bars::压制果谷物棒": {
+      "topic": "Granola bar",
+      "english": "Pressed Bars",
+      "chinese": "压制果谷物棒"
+    },
+    "Crispbread::脆面包": {
+      "topic": "Crispbread",
+      "english": "Crispbread",
+      "chinese": "脆面包"
+    },
+    "Olive Oil::橄榄油": {
+      "topic": "Olive oil",
+      "english": "Olive Oil",
+      "chinese": "橄榄油"
+    },
+    "Cheese::奶酪": {
+      "topic": "Cheese",
+      "english": "Cheese",
+      "chinese": "奶酪"
+    },
+    "Pick-up Sticks::婴幼儿手指零食棒": {
+      "topic": "Breadstick",
+      "english": "Pick-up Sticks",
+      "chinese": "婴幼儿手指零食棒"
+    },
+    "Milk::牛奶": {
+      "topic": "Milk",
+      "english": "Milk",
+      "chinese": "牛奶"
+    },
+    "Sweet Corn Fritters::甜玉米煎饼": {
+      "topic": "Corn fritter",
+      "english": "Sweet Corn Fritters",
+      "chinese": "甜玉米煎饼"
+    },
+    "Mozzarella Bites::马苏里拉奶酪小食": {
+      "topic": "Mozzarella sticks",
+      "english": "Mozzarella Bites",
+      "chinese": "马苏里拉奶酪小食"
+    },
+    "Macaroni Cheese::奶酪通心粉": {
+      "topic": "Macaroni and cheese",
+      "english": "Macaroni Cheese",
+      "chinese": "奶酪通心粉"
+    },
+    "Potato Mashies::土豆泥球": {
+      "topic": "Mashed potato",
+      "english": "Potato Mashies",
+      "chinese": "土豆泥球"
+    },
+    "Croquettes::可乐饼": {
+      "topic": "Croquette",
+      "english": "Croquettes",
+      "chinese": "可乐饼"
+    },
+    "Cauliflower Bites::花椰菜小食": {
+      "topic": "Cauliflower",
+      "english": "Cauliflower Bites",
+      "chinese": "花椰菜小食"
+    },
+    "Cheese Bites::奶酪小食": {
+      "topic": "Mozzarella sticks",
+      "english": "Cheese Bites",
+      "chinese": "奶酪小食"
+    },
+    "Pad Thai::泰式炒河粉": {
+      "topic": "Pad thai",
+      "english": "Pad Thai",
+      "chinese": "泰式炒河粉"
+    },
+    "Sausage Rolls::香肠酥卷": {
+      "topic": "Sausage roll",
+      "english": "Sausage Rolls",
+      "chinese": "香肠酥卷"
+    },
+    "Ice Cream::冰淇淋": {
+      "topic": "Ice cream",
+      "english": "Ice Cream",
+      "chinese": "冰淇淋"
+    },
+    "Roti Bread::印度烙饼": {
+      "topic": "Roti",
+      "english": "Roti Bread",
+      "chinese": "印度烙饼"
+    },
+    "Protein Powder::蛋白粉": {
+      "topic": "Protein supplement",
+      "english": "Protein Powder",
+      "chinese": "蛋白粉"
+    },
+    "Protein Bar::蛋白棒": {
+      "topic": "Granola bar",
+      "english": "Protein Bar",
+      "chinese": "蛋白棒"
+    },
+    "Whey Protein::乳清蛋白": {
+      "topic": "Whey protein",
+      "english": "Whey Protein",
+      "chinese": "乳清蛋白"
+    },
+    "Peanut Butter::花生酱": {
+      "topic": "Peanut butter",
+      "english": "Peanut Butter",
+      "chinese": "花生酱"
+    },
+    "Flaxseed::亚麻籽": {
+      "topic": "Flax",
+      "english": "Flaxseed",
+      "chinese": "亚麻籽"
+    },
+    "Quinoa::藜麦": {
+      "topic": "Quinoa",
+      "english": "Quinoa",
+      "chinese": "藜麦"
+    },
+    "Buckwheat::荞麦": {
+      "topic": "Buckwheat",
+      "english": "Buckwheat",
+      "chinese": "荞麦"
+    }
+  },
+  "drinks": {
+    "Orange Juice::橙汁": {
+      "topic": "Orange juice",
+      "english": "Orange Juice",
+      "chinese": "橙汁"
+    },
+    "Soft Drink::汽水": {
+      "topic": "Soft drink",
+      "english": "Soft Drink",
+      "chinese": "汽水"
+    },
+    "Energy Drink::能量饮料": {
+      "topic": "Energy drink",
+      "english": "Energy Drink",
+      "chinese": "能量饮料"
+    },
+    "Apple Juice::苹果汁": {
+      "topic": "Apple juice",
+      "english": "Apple Juice",
+      "chinese": "苹果汁"
+    },
+    "Tropical Juice::热带水果汁": {
+      "topic": "Fruit juice",
+      "english": "Tropical Juice",
+      "chinese": "热带水果汁"
+    },
+    "Greens Juice::绿蔬汁": {
+      "topic": "Green smoothie",
+      "english": "Greens Juice",
+      "chinese": "绿蔬汁"
+    },
+    "Juice::果汁": {
+      "topic": "Fruit juice",
+      "english": "Juice",
+      "chinese": "果汁"
+    },
+    "Coffee::咖啡": {
+      "topic": "Coffee",
+      "english": "Coffee",
+      "chinese": "咖啡"
+    },
+    "Smoothie::思慕雪／水果奶昔": {
+      "topic": "Smoothie",
+      "english": "Smoothie",
+      "chinese": "思慕雪／水果奶昔"
+    },
+    "Probiotic Drink::益生菌饮料": {
+      "topic": "Probiotic supplement",
+      "english": "Probiotic Drink",
+      "chinese": "益生菌饮料"
+    },
+    "Pineapple Juice::菠萝汁": {
+      "topic": "Pineapple juice",
+      "english": "Pineapple Juice",
+      "chinese": "菠萝汁"
+    },
+    "Lemonade::柠檬汽水": {
+      "topic": "Lemonade",
+      "english": "Lemonade",
+      "chinese": "柠檬汽水"
+    },
+    "Tonic Drink::滋补饮料": {
+      "topic": "Tonic water",
+      "english": "Tonic Drink",
+      "chinese": "滋补饮料"
+    },
+    "Grapefruit Juice::西柚汁": {
+      "topic": "Grapefruit juice",
+      "english": "Grapefruit Juice",
+      "chinese": "西柚汁"
+    },
+    "Cranberry Juice::蔓越莓汁": {
+      "topic": "Cranberry juice",
+      "english": "Cranberry Juice",
+      "chinese": "蔓越莓汁"
+    },
+    "Grape Juice::葡萄汁": {
+      "topic": "Grape juice",
+      "english": "Grape Juice",
+      "chinese": "葡萄汁"
+    },
+    "Tomato Juice::番茄汁": {
+      "topic": "Tomato juice",
+      "english": "Tomato Juice",
+      "chinese": "番茄汁"
+    },
+    "Coconut Water::椰子水": {
+      "topic": "Coconut water",
+      "english": "Coconut Water",
+      "chinese": "椰子水"
+    },
+    "Mineral Water::矿泉水": {
+      "topic": "Mineral water",
+      "english": "Mineral Water",
+      "chinese": "矿泉水"
+    },
+    "Sparkling Water::气泡水": {
+      "topic": "Sparkling water",
+      "english": "Sparkling Water",
+      "chinese": "气泡水"
+    },
+    "Soda Water::苏打水": {
+      "topic": "Soda water",
+      "english": "Soda Water",
+      "chinese": "苏打水"
+    },
+    "Tonic Water::汤力水": {
+      "topic": "Tonic water",
+      "english": "Tonic Water",
+      "chinese": "汤力水"
+    },
+    "Ginger Beer::姜汁汽水": {
+      "topic": "Ginger beer",
+      "english": "Ginger Beer",
+      "chinese": "姜汁汽水"
+    },
+    "Ginger Ale::姜味汽水": {
+      "topic": "Ginger ale",
+      "english": "Ginger Ale",
+      "chinese": "姜味汽水"
+    },
+    "Cola::可乐": {
+      "topic": "Cola",
+      "english": "Cola",
+      "chinese": "可乐"
+    },
+    "Cordial::浓缩果味饮料": {
+      "topic": "Cordials (drink)",
+      "english": "Cordial",
+      "chinese": "浓缩果味饮料"
+    },
+    "Sports Drink::运动饮料": {
+      "topic": "Sports drink",
+      "english": "Sports Drink",
+      "chinese": "运动饮料"
+    },
+    "Iced Tea::冰茶": {
+      "topic": "Iced tea",
+      "english": "Iced Tea",
+      "chinese": "冰茶"
+    },
+    "Kombucha::康普茶": {
+      "topic": "Kombucha",
+      "english": "Kombucha",
+      "chinese": "康普茶"
+    },
+    "Smoothie::思慕雪": {
+      "topic": "Smoothie",
+      "english": "Smoothie",
+      "chinese": "思慕雪"
+    },
+    "Coffee Beans::咖啡豆": {
+      "topic": "Coffee bean",
+      "english": "Coffee Beans",
+      "chinese": "咖啡豆"
+    },
+    "Ground Coffee::咖啡粉": {
+      "topic": "Coffee",
+      "english": "Ground Coffee",
+      "chinese": "咖啡粉"
+    },
+    "Instant Coffee::速溶咖啡": {
+      "topic": "Instant coffee",
+      "english": "Instant Coffee",
+      "chinese": "速溶咖啡"
+    },
+    "Coffee Capsules::咖啡胶囊": {
+      "topic": "Coffee capsule",
+      "english": "Coffee Capsules",
+      "chinese": "咖啡胶囊"
+    },
+    "Green Tea::绿茶": {
+      "topic": "Green tea",
+      "english": "Green Tea",
+      "chinese": "绿茶"
+    },
+    "Black Tea::红茶": {
+      "topic": "Black tea",
+      "english": "Black Tea",
+      "chinese": "红茶"
+    },
+    "Chai::印度香料茶": {
+      "topic": "Masala chai",
+      "english": "Chai",
+      "chinese": "印度香料茶"
+    },
+    "Peppermint::胡椒薄荷": {
+      "topic": "Peppermint tea",
+      "english": "Peppermint",
+      "chinese": "胡椒薄荷"
+    },
+    "Hot Chocolate::热巧克力饮料": {
+      "topic": "Hot chocolate",
+      "english": "Hot Chocolate",
+      "chinese": "热巧克力饮料"
+    }
+  },
+  "liquorland": {
+    "Vodka::伏特加": {
+      "topic": "Vodka",
+      "english": "Vodka",
+      "chinese": "伏特加"
+    },
+    "Tequila::龙舌兰酒": {
+      "topic": "Tequila",
+      "english": "Tequila",
+      "chinese": "龙舌兰酒"
+    },
+    "Whiskey::威士忌": {
+      "topic": "Scotch whisky",
+      "english": "Whiskey",
+      "chinese": "威士忌"
+    },
+    "Elderflower Liqueur::接骨木花利口酒": {
+      "topic": "Elderflower liqueur",
+      "english": "Elderflower Liqueur",
+      "chinese": "接骨木花利口酒"
+    },
+    "Tequila Liqueur::龙舌兰利口酒": {
+      "topic": "Tequila",
+      "english": "Tequila Liqueur",
+      "chinese": "龙舌兰利口酒"
+    },
+    "Scotch Whisky::苏格兰威士忌": {
+      "topic": "Scotch whisky",
+      "english": "Scotch Whisky",
+      "chinese": "苏格兰威士忌"
+    },
+    "Bourbon::波本威士忌": {
+      "topic": "Bourbon whiskey",
+      "english": "Bourbon",
+      "chinese": "波本威士忌"
+    },
+    "Japanese Whisky::日本威士忌": {
+      "topic": "Japanese whisky",
+      "english": "Japanese Whisky",
+      "chinese": "日本威士忌"
+    },
+    "Pinot Noir::黑皮诺葡萄酒": {
+      "topic": "Pinot noir",
+      "english": "Pinot Noir",
+      "chinese": "黑皮诺葡萄酒"
+    },
+    "Shiraz::设拉子葡萄酒": {
+      "topic": "Shiraz",
+      "english": "Shiraz",
+      "chinese": "设拉子葡萄酒"
+    },
+    "Sparkling::起泡酒": {
+      "topic": "Sparkling wine",
+      "english": "Sparkling",
+      "chinese": "起泡酒"
+    },
+    "Sauvignon Blanc::长相思葡萄酒": {
+      "topic": "Sauvignon blanc",
+      "english": "Sauvignon Blanc",
+      "chinese": "长相思葡萄酒"
+    },
+    "Lager::拉格啤酒": {
+      "topic": "Lager",
+      "english": "Lager",
+      "chinese": "拉格啤酒"
+    },
+    "Red Blend::混酿红葡萄酒": {
+      "topic": "Wine bottle",
+      "english": "Red Blend",
+      "chinese": "混酿红葡萄酒"
+    },
+    "Cognac::干邑白兰地": {
+      "topic": "Cognac",
+      "english": "Cognac",
+      "chinese": "干邑白兰地"
+    },
+    "Gin::金酒": {
+      "topic": "Gin",
+      "english": "Gin",
+      "chinese": "金酒"
+    },
+    "Champagne::香槟": {
+      "topic": "Champagne",
+      "english": "Champagne",
+      "chinese": "香槟"
+    },
+    "Whisky::威士忌": {
+      "topic": "Scotch whisky",
+      "english": "Whisky",
+      "chinese": "威士忌"
+    },
+    "Pinot Gris::灰皮诺葡萄酒": {
+      "topic": "Pinot gris",
+      "english": "Pinot Gris",
+      "chinese": "灰皮诺葡萄酒"
+    },
+    "Cabernet Sauvignon::赤霞珠葡萄酒": {
+      "topic": "Cabernet sauvignon",
+      "english": "Cabernet Sauvignon",
+      "chinese": "赤霞珠葡萄酒"
+    },
+    "Merlot::梅洛葡萄酒": {
+      "topic": "Merlot",
+      "english": "Merlot",
+      "chinese": "梅洛葡萄酒"
+    },
+    "Chardonnay::霞多丽葡萄酒": {
+      "topic": "Chardonnay",
+      "english": "Chardonnay",
+      "chinese": "霞多丽葡萄酒"
+    },
+    "Pinot Grigio::灰皮诺葡萄酒": {
+      "topic": "Pinot grigio",
+      "english": "Pinot Grigio",
+      "chinese": "灰皮诺葡萄酒"
+    },
+    "Riesling::雷司令葡萄酒": {
+      "topic": "Riesling",
+      "english": "Riesling",
+      "chinese": "雷司令葡萄酒"
+    },
+    "Moscato::莫斯卡托葡萄酒": {
+      "topic": "Moscato",
+      "english": "Moscato",
+      "chinese": "莫斯卡托葡萄酒"
+    },
+    "Prosecco::普罗塞克起泡酒": {
+      "topic": "Prosecco",
+      "english": "Prosecco",
+      "chinese": "普罗塞克起泡酒"
+    },
+    "Rose::桃红葡萄酒": {
+      "topic": "Rosé",
+      "english": "Rose",
+      "chinese": "桃红葡萄酒"
+    },
+    "Pale Ale::淡色艾尔啤酒": {
+      "topic": "India pale ale",
+      "english": "Pale Ale",
+      "chinese": "淡色艾尔啤酒"
+    },
+    "Stout::世涛啤酒": {
+      "topic": "Stout",
+      "english": "Stout",
+      "chinese": "世涛啤酒"
+    },
+    "Cider::苹果酒": {
+      "topic": "Cider",
+      "english": "Cider",
+      "chinese": "苹果酒"
+    },
+    "Rum::朗姆酒": {
+      "topic": "Rum",
+      "english": "Rum",
+      "chinese": "朗姆酒"
+    },
+    "Brandy::白兰地": {
+      "topic": "Brandy",
+      "english": "Brandy",
+      "chinese": "白兰地"
+    },
+    "Liqueur::利口酒": {
+      "topic": "Liqueur",
+      "english": "Liqueur",
+      "chinese": "利口酒"
+    }
+  },
+  "frozen": {
+    "Ice Bars::冰淇淋棒": {
+      "topic": "Ice pop",
+      "english": "Ice Bars",
+      "chinese": "冰淇淋棒"
+    },
+    "Garlic Bread::蒜香面包": {
+      "topic": "Garlic bread",
+      "english": "Garlic Bread",
+      "chinese": "蒜香面包"
+    },
+    "Barramundi::尖吻鲈／金目鲈": {
+      "topic": "Barramundi",
+      "english": "Barramundi",
+      "chinese": "尖吻鲈／金目鲈"
+    },
+    "Southern Blue Whiting::南蓝鳕": {
+      "topic": "Micromesistius australis",
+      "english": "Southern Blue Whiting",
+      "chinese": "南蓝鳕"
+    },
+    "Honey Chicken::蜜汁鸡": {
+      "topic": "Honey chicken",
+      "english": "Honey Chicken",
+      "chinese": "蜜汁鸡"
+    },
+    "Fish Fillets::鱼片": {
+      "topic": "Fish fillet",
+      "english": "Fish Fillets",
+      "chinese": "鱼片"
+    },
+    "Potato Chips::薯条": {
+      "topic": "French fries",
+      "english": "Potato Chips",
+      "chinese": "薯条"
+    },
+    "Hoki::蓝鳕鱼": {
+      "topic": "Macruronus novaezelandiae",
+      "english": "Hoki",
+      "chinese": "蓝鳕鱼"
+    },
+    "Ice Cream::冰淇淋": {
+      "topic": "Ice cream",
+      "english": "Ice Cream",
+      "chinese": "冰淇淋"
+    },
+    "Chicken Kyiv::基辅鸡卷": {
+      "topic": "Chicken Kiev",
+      "english": "Chicken Kyiv",
+      "chinese": "基辅鸡卷"
+    },
+    "Sweet Corn Fritters::甜玉米煎饼": {
+      "topic": "Corn fritter",
+      "english": "Sweet Corn Fritters",
+      "chinese": "甜玉米煎饼"
+    },
+    "Arancini::意式炸饭团": {
+      "topic": "Arancini",
+      "english": "Arancini",
+      "chinese": "意式炸饭团"
+    },
+    "Prawns::虾": {
+      "topic": "Shrimp and prawn as food",
+      "english": "Prawns",
+      "chinese": "虾"
+    },
+    "Potato Mashies::土豆泥球": {
+      "topic": "Mashed potato",
+      "english": "Potato Mashies",
+      "chinese": "土豆泥球"
+    },
+    "Mozzarella Bites::马苏里拉奶酪小食": {
+      "topic": "Mozzarella sticks",
+      "english": "Mozzarella Bites",
+      "chinese": "马苏里拉奶酪小食"
+    },
+    "Croquette::可乐饼": {
+      "topic": "Croquette",
+      "english": "Croquette",
+      "chinese": "可乐饼"
+    },
+    "Cottage Pie::牛肉土豆泥派": {
+      "topic": "Shepherd's pie",
+      "english": "Cottage Pie",
+      "chinese": "牛肉土豆泥派"
+    },
+    "Macaroni Cheese::奶酪通心粉": {
+      "topic": "Macaroni and cheese",
+      "english": "Macaroni Cheese",
+      "chinese": "奶酪通心粉"
+    },
+    "Cheeseburger Bites::芝士汉堡小食": {
+      "topic": "Cheeseburger",
+      "english": "Cheeseburger Bites",
+      "chinese": "芝士汉堡小食"
+    },
+    "Spring Rolls::春卷": {
+      "topic": "Spring roll",
+      "english": "Spring Rolls",
+      "chinese": "春卷"
+    },
+    "Peas::豌豆": {
+      "topic": "Pea",
+      "english": "Peas",
+      "chinese": "豌豆"
+    },
+    "Green Beans::四季豆": {
+      "topic": "Green bean",
+      "english": "Green Beans",
+      "chinese": "四季豆"
+    },
+    "Mixed Vegetables::混合蔬菜": {
+      "topic": "Mixed vegetables",
+      "english": "Mixed Vegetables",
+      "chinese": "混合蔬菜"
+    },
+    "Spinach::菠菜": {
+      "topic": "Spinach",
+      "english": "Spinach",
+      "chinese": "菠菜"
+    },
+    "Berries::浆果": {
+      "topic": "Berry",
+      "english": "Berries",
+      "chinese": "浆果"
+    },
+    "Cherry::樱桃": {
+      "topic": "Cherry",
+      "english": "Cherry",
+      "chinese": "樱桃"
+    },
+    "Pastry::酥皮面团": {
+      "topic": "Pastry",
+      "english": "Pastry",
+      "chinese": "酥皮面团"
+    },
+    "Puff Pastry::起酥皮": {
+      "topic": "Puff pastry",
+      "english": "Puff Pastry",
+      "chinese": "起酥皮"
+    },
+    "Shortcrust Pastry::挞皮面团": {
+      "topic": "Shortcrust pastry",
+      "english": "Shortcrust Pastry",
+      "chinese": "挞皮面团"
+    },
+    "Pizza::披萨": {
+      "topic": "Pizza",
+      "english": "Pizza",
+      "chinese": "披萨"
+    },
+    "Lasagne::千层面": {
+      "topic": "Lasagne",
+      "english": "Lasagne",
+      "chinese": "千层面"
+    },
+    "Dumplings::饺子": {
+      "topic": "Dumpling",
+      "english": "Dumplings",
+      "chinese": "饺子"
+    },
+    "Gyoza::日式煎饺": {
+      "topic": "Jiaozi",
+      "english": "Gyoza",
+      "chinese": "日式煎饺"
+    },
+    "Wontons::馄饨": {
+      "topic": "Wonton",
+      "english": "Wontons",
+      "chinese": "馄饨"
+    },
+    "Dim Sims::澳式点心": {
+      "topic": "Dim sim",
+      "english": "Dim Sims",
+      "chinese": "澳式点心"
+    },
+    "Samosa::咖喱角": {
+      "topic": "Samosa",
+      "english": "Samosa",
+      "chinese": "咖喱角"
+    },
+    "Hash Browns::薯饼": {
+      "topic": "Hash browns",
+      "english": "Hash Browns",
+      "chinese": "薯饼"
+    },
+    "Potato Gems::小薯球": {
+      "topic": "Tater tots",
+      "english": "Potato Gems",
+      "chinese": "小薯球"
+    },
+    "Chicken Nuggets::鸡块": {
+      "topic": "Chicken nugget",
+      "english": "Chicken Nuggets",
+      "chinese": "鸡块"
+    },
+    "Fish Fingers::鱼条": {
+      "topic": "Fish finger",
+      "english": "Fish Fingers",
+      "chinese": "鱼条"
+    },
+    "Meat Pies::肉馅派": {
+      "topic": "Meat pie",
+      "english": "Meat Pies",
+      "chinese": "肉馅派"
+    },
+    "Sausage Roll::香肠酥卷": {
+      "topic": "Sausage roll",
+      "english": "Sausage Roll",
+      "chinese": "香肠酥卷"
+    },
+    "Waffle::华夫饼": {
+      "topic": "Waffle",
+      "english": "Waffle",
+      "chinese": "华夫饼"
+    },
+    "Gelato::意式冰淇淋": {
+      "topic": "Gelato",
+      "english": "Gelato",
+      "chinese": "意式冰淇淋"
+    },
+    "Sorbet::雪葩": {
+      "topic": "Sorbet",
+      "english": "Sorbet",
+      "chinese": "雪葩"
+    }
+  },
+  "cleaning-laundry": {
+    "Paper Towel::厨房纸": {
+      "topic": "Paper towel",
+      "english": "Paper Towel",
+      "chinese": "厨房纸"
+    },
+    "Laundry::洗衣": {
+      "topic": "Laundry detergent",
+      "english": "Laundry",
+      "chinese": "洗衣"
+    },
+    "Laundry Liquid::洗衣液": {
+      "topic": "Laundry detergent",
+      "english": "Laundry Liquid",
+      "chinese": "洗衣液"
+    },
+    "Glass Cleaner::玻璃清洁剂": {
+      "topic": "Glass cleaner",
+      "english": "Glass Cleaner",
+      "chinese": "玻璃清洁剂"
+    },
+    "Dishwashing Liquid::洗洁精": {
+      "topic": "Dishwashing liquid",
+      "english": "Dishwashing Liquid",
+      "chinese": "洗洁精"
+    },
+    "Dishwasher Tablets::洗碗机洗涤块": {
+      "topic": "Dishwasher detergent",
+      "english": "Dishwasher Tablets",
+      "chinese": "洗碗机洗涤块"
+    },
+    "Laundry Capsules::洗衣凝珠": {
+      "topic": "Laundry detergent pod",
+      "english": "Laundry Capsules",
+      "chinese": "洗衣凝珠"
+    },
+    "Bin Liner::垃圾袋": {
+      "topic": "Garbage bag",
+      "english": "Bin Liner",
+      "chinese": "垃圾袋"
+    },
+    "Toilet Paper::卫生纸": {
+      "topic": "Toilet paper",
+      "english": "Toilet Paper",
+      "chinese": "卫生纸"
+    },
+    "Stain Remover::去渍剂": {
+      "topic": "Stain remover",
+      "english": "Stain Remover",
+      "chinese": "去渍剂"
+    },
+    "Toilet Rolls::卷筒卫生纸": {
+      "topic": "Toilet paper",
+      "english": "Toilet Rolls",
+      "chinese": "卷筒卫生纸"
+    },
+    "Dishwasher Deep Cleaner::洗碗机机体清洁剂": {
+      "topic": "Dishwasher detergent",
+      "english": "Dishwasher Deep Cleaner",
+      "chinese": "洗碗机机体清洁剂"
+    },
+    "Fabric Conditioner::衣物柔顺剂": {
+      "topic": "Fabric softener",
+      "english": "Fabric Conditioner",
+      "chinese": "衣物柔顺剂"
+    },
+    "Surface Cleaning Spray::表面清洁喷雾": {
+      "topic": "Cleaning agent",
+      "english": "Surface Cleaning Spray",
+      "chinese": "表面清洁喷雾"
+    },
+    "Multipurpose Cleaner::多用途清洁剂": {
+      "topic": "Cleaning agent",
+      "english": "Multipurpose Cleaner",
+      "chinese": "多用途清洁剂"
+    },
+    "Washing Machine Cleaner::洗衣机清洁剂": {
+      "topic": "Cleaning agent",
+      "english": "Washing Machine Cleaner",
+      "chinese": "洗衣机清洁剂"
+    },
+    "Bathroom Cleaning Spray::浴室清洁喷雾": {
+      "topic": "Cleaning agent",
+      "english": "Bathroom Cleaning Spray",
+      "chinese": "浴室清洁喷雾"
+    },
+    "Air Freshener::空气清新剂": {
+      "topic": "Air freshener",
+      "english": "Air Freshener",
+      "chinese": "空气清新剂"
+    },
+    "Storage Bags::收纳袋": {
+      "topic": "Plastic bag",
+      "english": "Storage Bags",
+      "chinese": "收纳袋"
+    },
+    "Toilet Cleaner::洁厕剂": {
+      "topic": "Toilet cleaner",
+      "english": "Toilet Cleaner",
+      "chinese": "洁厕剂"
+    },
+    "Toilet Tissue::卫生纸": {
+      "topic": "Toilet paper",
+      "english": "Toilet Tissue",
+      "chinese": "卫生纸"
+    },
+    "Facial Tissues::面巾纸": {
+      "topic": "Facial tissue",
+      "english": "Facial Tissues",
+      "chinese": "面巾纸"
+    },
+    "Laundry Powder::洗衣粉": {
+      "topic": "Laundry detergent",
+      "english": "Laundry Powder",
+      "chinese": "洗衣粉"
+    },
+    "Fabric Softener::衣物柔顺剂": {
+      "topic": "Fabric softener",
+      "english": "Fabric Softener",
+      "chinese": "衣物柔顺剂"
+    },
+    "Bleach::漂白剂": {
+      "topic": "Bleach",
+      "english": "Bleach",
+      "chinese": "漂白剂"
+    },
+    "Disinfectant::消毒剂": {
+      "topic": "Disinfectant",
+      "english": "Disinfectant",
+      "chinese": "消毒剂"
+    },
+    "Dishwasher Tablets::洗碗块": {
+      "topic": "Dishwasher detergent",
+      "english": "Dishwasher Tablets",
+      "chinese": "洗碗块"
+    },
+    "Rinse Aid::洗碗机漂洗剂": {
+      "topic": "Rinse aid",
+      "english": "Rinse Aid",
+      "chinese": "洗碗机漂洗剂"
+    },
+    "Oven Cleaner::烤箱清洁剂": {
+      "topic": "Cleaning agent",
+      "english": "Oven Cleaner",
+      "chinese": "烤箱清洁剂"
+    },
+    "Shower Cleaner::淋浴间清洁剂": {
+      "topic": "Cleaning agent",
+      "english": "Shower Cleaner",
+      "chinese": "淋浴间清洁剂"
+    },
+    "Drain Cleaner::管道疏通剂": {
+      "topic": "Drain cleaner",
+      "english": "Drain Cleaner",
+      "chinese": "管道疏通剂"
+    },
+    "Floor Cleaner::地板清洁剂": {
+      "topic": "Cleaning agent",
+      "english": "Floor Cleaner",
+      "chinese": "地板清洁剂"
+    },
+    "Cleaning Wipes::清洁湿巾": {
+      "topic": "Wet wipe",
+      "english": "Cleaning Wipes",
+      "chinese": "清洁湿巾"
+    },
+    "Insect Repellent::驱虫剂": {
+      "topic": "Insect repellent",
+      "english": "Insect Repellent",
+      "chinese": "驱虫剂"
+    },
+    "Insect Spray::杀虫喷雾": {
+      "topic": "Insecticide",
+      "english": "Insect Spray",
+      "chinese": "杀虫喷雾"
+    },
+    "Garbage Bags::垃圾袋": {
+      "topic": "Garbage bag",
+      "english": "Garbage Bags",
+      "chinese": "垃圾袋"
+    },
+    "Bin Liners::垃圾桶内衬袋": {
+      "topic": "Garbage bag",
+      "english": "Bin Liners",
+      "chinese": "垃圾桶内衬袋"
+    },
+    "Freezer Bags::冷冻食品袋": {
+      "topic": "Plastic bag",
+      "english": "Freezer Bags",
+      "chinese": "冷冻食品袋"
+    },
+    "Sandwich Bags::三明治袋": {
+      "topic": "Plastic bag",
+      "english": "Sandwich Bags",
+      "chinese": "三明治袋"
+    },
+    "Storage Bags::食品储存袋": {
+      "topic": "Plastic bag",
+      "english": "Storage Bags",
+      "chinese": "食品储存袋"
+    },
+    "Cling Wrap::保鲜膜": {
+      "topic": "Plastic wrap",
+      "english": "Cling Wrap",
+      "chinese": "保鲜膜"
+    },
+    "Aluminium Foil::铝箔纸": {
+      "topic": "Aluminium foil",
+      "english": "Aluminium Foil",
+      "chinese": "铝箔纸"
+    },
+    "Baking Paper::烘焙纸": {
+      "topic": "Parchment paper",
+      "english": "Baking Paper",
+      "chinese": "烘焙纸"
+    },
+    "Sponges::海绵": {
+      "topic": "Sponge (tool)",
+      "english": "Sponges",
+      "chinese": "海绵"
+    },
+    "Scourers::百洁布": {
+      "topic": "Scouring pad",
+      "english": "Scourers",
+      "chinese": "百洁布"
+    },
+    "Microfibre Cloths::超细纤维抹布": {
+      "topic": "Microfiber",
+      "english": "Microfibre Cloths",
+      "chinese": "超细纤维抹布"
+    },
+    "Rubber Gloves::橡胶手套": {
+      "topic": "Rubber glove",
+      "english": "Rubber Gloves",
+      "chinese": "橡胶手套"
+    },
+    "Ammonia::氨水清洁剂": {
+      "topic": "Ammonia",
+      "english": "Ammonia",
+      "chinese": "氨水清洁剂"
+    }
+  },
+  "health-beauty": {
+    "Toothpaste::牙膏": {
+      "topic": "Toothpaste",
+      "english": "Toothpaste",
+      "chinese": "牙膏"
+    },
+    "Body Wash::沐浴露": {
+      "topic": "Shower gel",
+      "english": "Body Wash",
+      "chinese": "沐浴露"
+    },
+    "Intimate Wash::私处清洁液": {
+      "topic": "Shower gel",
+      "english": "Intimate Wash",
+      "chinese": "私处清洁液"
+    },
+    "Hair + Body Mist::头发及身体香氛喷雾": {
+      "topic": "Perfume",
+      "english": "Hair + Body Mist",
+      "chinese": "头发及身体香氛喷雾"
+    },
+    "Magnesium::镁补充剂": {
+      "topic": "Magnesium supplement",
+      "english": "Magnesium",
+      "chinese": "镁补充剂"
+    },
+    "Body Scrub::身体磨砂膏": {
+      "topic": "Body scrub",
+      "english": "Body Scrub",
+      "chinese": "身体磨砂膏"
+    },
+    "Balm::膏剂": {
+      "topic": "Ointment",
+      "english": "Balm",
+      "chinese": "膏剂"
+    },
+    "Travel Wipes::便携湿巾": {
+      "topic": "Wet wipe",
+      "english": "Travel Wipes",
+      "chinese": "便携湿巾"
+    },
+    "Shampoo::洗发水": {
+      "topic": "Shampoo",
+      "english": "Shampoo",
+      "chinese": "洗发水"
+    },
+    "Beauty Bar::香皂": {
+      "topic": "Soap",
+      "english": "Beauty Bar",
+      "chinese": "香皂"
+    },
+    "Hand Wash::洗手液": {
+      "topic": "Hand washing",
+      "english": "Hand Wash",
+      "chinese": "洗手液"
+    },
+    "Deodorant::除臭剂": {
+      "topic": "Deodorant",
+      "english": "Deodorant",
+      "chinese": "除臭剂"
+    },
+    "Conditioner::护发素": {
+      "topic": "Hair conditioner",
+      "english": "Conditioner",
+      "chinese": "护发素"
+    },
+    "Mouthwash::漱口水": {
+      "topic": "Mouthwash",
+      "english": "Mouthwash",
+      "chinese": "漱口水"
+    },
+    "Collagen Peptides Powder::胶原蛋白肽粉": {
+      "topic": "Collagen supplement",
+      "english": "Collagen Peptides Powder",
+      "chinese": "胶原蛋白肽粉"
+    },
+    "Pads::卫生巾": {
+      "topic": "Menstrual pad",
+      "english": "Pads",
+      "chinese": "卫生巾"
+    },
+    "Liners::护垫": {
+      "topic": "Pantyliner",
+      "english": "Liners",
+      "chinese": "护垫"
+    },
+    "Leave In Spray::免洗护发喷雾": {
+      "topic": "Hair conditioner",
+      "english": "Leave In Spray",
+      "chinese": "免洗护发喷雾"
+    },
+    "Wipes::清洁湿巾": {
+      "topic": "Wet wipe",
+      "english": "Wipes",
+      "chinese": "清洁湿巾"
+    },
+    "Lip Balm::润唇膏": {
+      "topic": "Lip balm",
+      "english": "Lip Balm",
+      "chinese": "润唇膏"
+    },
+    "Toothbrush::牙刷": {
+      "topic": "Toothbrush",
+      "english": "Toothbrush",
+      "chinese": "牙刷"
+    },
+    "Dental Floss::牙线": {
+      "topic": "Dental floss",
+      "english": "Dental Floss",
+      "chinese": "牙线"
+    },
+    "Hair Spray::定型喷雾": {
+      "topic": "Hair spray",
+      "english": "Hair Spray",
+      "chinese": "定型喷雾"
+    },
+    "Hair Colour::染发剂": {
+      "topic": "Hair coloring",
+      "english": "Hair Colour",
+      "chinese": "染发剂"
+    },
+    "Dry Shampoo::干洗喷雾": {
+      "topic": "Dry shampoo",
+      "english": "Dry Shampoo",
+      "chinese": "干洗喷雾"
+    },
+    "Bodywash::沐浴露": {
+      "topic": "Shower gel",
+      "english": "Bodywash",
+      "chinese": "沐浴露"
+    },
+    "Soap::香皂": {
+      "topic": "Soap",
+      "english": "Soap",
+      "chinese": "香皂"
+    },
+    "Antiperspirant::止汗剂": {
+      "topic": "Deodorant",
+      "english": "Antiperspirant",
+      "chinese": "止汗剂"
+    },
+    "Razor::剃须刀": {
+      "topic": "Razor",
+      "english": "Razor",
+      "chinese": "剃须刀"
+    },
+    "Razor Blades::剃须刀片": {
+      "topic": "Razor",
+      "english": "Razor Blades",
+      "chinese": "剃须刀片"
+    },
+    "Shaving Cream::剃须膏": {
+      "topic": "Shaving cream",
+      "english": "Shaving Cream",
+      "chinese": "剃须膏"
+    },
+    "Shave Gel::剃须啫喱": {
+      "topic": "Shaving cream",
+      "english": "Shave Gel",
+      "chinese": "剃须啫喱"
+    },
+    "Moisturiser::保湿霜": {
+      "topic": "Moisturizer",
+      "english": "Moisturiser",
+      "chinese": "保湿霜"
+    },
+    "Sunscreen::防晒霜": {
+      "topic": "Sunscreen",
+      "english": "Sunscreen",
+      "chinese": "防晒霜"
+    },
+    "Cleanser::洁面产品": {
+      "topic": "Skin cleanser",
+      "english": "Cleanser",
+      "chinese": "洁面产品"
+    },
+    "Toner::爽肤水": {
+      "topic": "Skin toner",
+      "english": "Toner",
+      "chinese": "爽肤水"
+    },
+    "Serum::精华液": {
+      "topic": "Facial serum",
+      "english": "Serum",
+      "chinese": "精华液"
+    },
+    "Concealer::遮瑕膏": {
+      "topic": "Concealer",
+      "english": "Concealer",
+      "chinese": "遮瑕膏"
+    },
+    "Foundation::粉底": {
+      "topic": "Foundation (cosmetics)",
+      "english": "Foundation",
+      "chinese": "粉底"
+    },
+    "Mascara::睫毛膏": {
+      "topic": "Mascara cosmetics",
+      "english": "Mascara",
+      "chinese": "睫毛膏"
+    },
+    "Eyeliner::眼线笔": {
+      "topic": "Eye liner",
+      "english": "Eyeliner",
+      "chinese": "眼线笔"
+    },
+    "Nail Polish::指甲油": {
+      "topic": "Nail polish",
+      "english": "Nail Polish",
+      "chinese": "指甲油"
+    },
+    "Tampons::卫生棉条": {
+      "topic": "Tampon",
+      "english": "Tampons",
+      "chinese": "卫生棉条"
+    },
+    "Panty Liners::卫生护垫": {
+      "topic": "Pantyliner",
+      "english": "Panty Liners",
+      "chinese": "卫生护垫"
+    },
+    "Plasters::创可贴": {
+      "topic": "Adhesive bandage",
+      "english": "Plasters",
+      "chinese": "创可贴"
+    },
+    "Antiseptic::抗菌消毒剂": {
+      "topic": "Antiseptic",
+      "english": "Antiseptic",
+      "chinese": "抗菌消毒剂"
+    },
+    "Paracetamol::对乙酰氨基酚": {
+      "topic": "Paracetamol tablets",
+      "english": "Paracetamol",
+      "chinese": "对乙酰氨基酚"
+    },
+    "Ibuprofen::布洛芬": {
+      "topic": "Ibuprofen tablets",
+      "english": "Ibuprofen",
+      "chinese": "布洛芬"
+    },
+    "Multivitamin::复合维生素": {
+      "topic": "Multivitamin",
+      "english": "Multivitamin",
+      "chinese": "复合维生素"
+    },
+    "Fish Oil::鱼油": {
+      "topic": "Fish oil capsules",
+      "english": "Fish Oil",
+      "chinese": "鱼油"
+    },
+    "Probiotic::益生菌": {
+      "topic": "Probiotic supplement",
+      "english": "Probiotic",
+      "chinese": "益生菌"
+    }
+  },
+  "baby": {
+    "Wipes::湿巾": {
+      "topic": "Wet wipe",
+      "english": "Wipes",
+      "chinese": "湿巾"
+    },
+    "Probiotic Drops::益生菌滴剂": {
+      "topic": "Probiotic supplement",
+      "english": "Probiotic Drops",
+      "chinese": "益生菌滴剂"
+    },
+    "Soother::安抚奶嘴": {
+      "topic": "Pacifier",
+      "english": "Soother",
+      "chinese": "安抚奶嘴"
+    },
+    "Yoghurt Drops::酸奶溶豆": {
+      "topic": "Yogurt",
+      "english": "Yoghurt Drops",
+      "chinese": "酸奶溶豆"
+    },
+    "Chewables::咀嚼片": {
+      "topic": "Multivitamin",
+      "english": "Chewables",
+      "chinese": "咀嚼片"
+    },
+    "Wash & Shampoo::洗发沐浴二合一": {
+      "topic": "Shampoo",
+      "english": "Wash & Shampoo",
+      "chinese": "洗发沐浴二合一"
+    },
+    "Snack Bars::零食棒": {
+      "topic": "Granola bar",
+      "english": "Snack Bars",
+      "chinese": "零食棒"
+    },
+    "Pizza Straws::披萨味脆条": {
+      "topic": "Cheese straw",
+      "english": "Pizza Straws",
+      "chinese": "披萨味脆条"
+    },
+    "Star Puffs::星形泡芙": {
+      "topic": "Puffed grain",
+      "english": "Star Puffs",
+      "chinese": "星形泡芙"
+    },
+    "Nappy Pants::拉拉裤": {
+      "topic": "Diaper",
+      "english": "Nappy Pants",
+      "chinese": "拉拉裤"
+    },
+    "Nappies::纸尿裤": {
+      "topic": "Diaper",
+      "english": "Nappies",
+      "chinese": "纸尿裤"
+    },
+    "Smoothie Pouch::袋装水果奶昔": {
+      "topic": "Baby food",
+      "english": "Smoothie Pouch",
+      "chinese": "袋装水果奶昔"
+    },
+    "Baby Oil::婴儿润肤油": {
+      "topic": "Baby oil",
+      "english": "Baby Oil",
+      "chinese": "婴儿润肤油"
+    },
+    "Corn Sticks::玉米条": {
+      "topic": "Corn snack",
+      "english": "Corn Sticks",
+      "chinese": "玉米条"
+    },
+    "Top To Toe Wash::婴儿全身清洁液": {
+      "topic": "Shower gel",
+      "english": "Top To Toe Wash",
+      "chinese": "婴儿全身清洁液"
+    },
+    "Oat Biscuits::燕麦饼干": {
+      "topic": "Oatmeal cookie",
+      "english": "Oat Biscuits",
+      "chinese": "燕麦饼干"
+    },
+    "Apple Puree::苹果泥": {
+      "topic": "Baby food",
+      "english": "Apple Puree",
+      "chinese": "苹果泥"
+    },
+    "Baby Food Puree::婴儿果蔬泥": {
+      "topic": "Baby food",
+      "english": "Baby Food Puree",
+      "chinese": "婴儿果蔬泥"
+    },
+    "Rice Cakes::米饼": {
+      "topic": "Rice cake",
+      "english": "Rice Cakes",
+      "chinese": "米饼"
+    },
+    "Swim Nappies::游泳纸尿裤": {
+      "topic": "Swim diaper",
+      "english": "Swim Nappies",
+      "chinese": "游泳纸尿裤"
+    },
+    "Baby Wipes::婴儿湿巾": {
+      "topic": "Wet wipe",
+      "english": "Baby Wipes",
+      "chinese": "婴儿湿巾"
+    },
+    "Water Wipes::水湿巾": {
+      "topic": "Wet wipe",
+      "english": "Water Wipes",
+      "chinese": "水湿巾"
+    },
+    "Infant Formula::婴儿配方奶粉": {
+      "topic": "Infant formula",
+      "english": "Infant Formula",
+      "chinese": "婴儿配方奶粉"
+    },
+    "Toddler Milk::幼儿配方奶": {
+      "topic": "Infant formula",
+      "english": "Toddler Milk",
+      "chinese": "幼儿配方奶"
+    },
+    "Nursing Pads::防溢乳垫": {
+      "topic": "Nursing pad",
+      "english": "Nursing Pads",
+      "chinese": "防溢乳垫"
+    },
+    "Baby Bottle::婴儿奶瓶": {
+      "topic": "Baby bottle",
+      "english": "Baby Bottle",
+      "chinese": "婴儿奶瓶"
+    },
+    "Teats::奶嘴": {
+      "topic": "Baby bottle",
+      "english": "Teats",
+      "chinese": "奶嘴"
+    },
+    "Teether::牙胶": {
+      "topic": "Teether",
+      "english": "Teether",
+      "chinese": "牙胶"
+    },
+    "Bib::围嘴": {
+      "topic": "Bib (garment)",
+      "english": "Bib",
+      "chinese": "围嘴"
+    },
+    "Baby Lotion::婴儿润肤乳": {
+      "topic": "Moisturizer",
+      "english": "Baby Lotion",
+      "chinese": "婴儿润肤乳"
+    },
+    "Baby Powder::婴儿爽身粉": {
+      "topic": "Baby powder",
+      "english": "Baby Powder",
+      "chinese": "婴儿爽身粉"
+    },
+    "Rice Rusks::米饼": {
+      "topic": "Rusk",
+      "english": "Rice Rusks",
+      "chinese": "米饼"
+    },
+    "Baby Food::婴儿辅食": {
+      "topic": "Baby food",
+      "english": "Baby Food",
+      "chinese": "婴儿辅食"
+    },
+    "Puree::果蔬泥": {
+      "topic": "Baby food",
+      "english": "Puree",
+      "chinese": "果蔬泥"
+    },
+    "Bodysuit::婴儿连体衣": {
+      "topic": "Infant bodysuit",
+      "english": "Bodysuit",
+      "chinese": "婴儿连体衣"
+    },
+    "Sippy Cup::学饮杯": {
+      "topic": "Sippy cup",
+      "english": "Sippy Cup",
+      "chinese": "学饮杯"
+    },
+    "Straw Cup::吸管杯": {
+      "topic": "Sippy cup",
+      "english": "Straw Cup",
+      "chinese": "吸管杯"
+    }
+  },
+  "pet": {
+    "Wet Cat Food::湿猫粮": {
+      "topic": "Cat food",
+      "english": "Wet Cat Food",
+      "chinese": "湿猫粮"
+    },
+    "Cat Food::猫粮": {
+      "topic": "Cat food",
+      "english": "Cat Food",
+      "chinese": "猫粮"
+    },
+    "Dog Treats::狗零食": {
+      "topic": "Dog food",
+      "english": "Dog Treats",
+      "chinese": "狗零食"
+    },
+    "Dry Cat Food::干猫粮": {
+      "topic": "Cat food",
+      "english": "Dry Cat Food",
+      "chinese": "干猫粮"
+    },
+    "Cat Treats::猫零食": {
+      "topic": "Cat food",
+      "english": "Cat Treats",
+      "chinese": "猫零食"
+    },
+    "Wet Dog Food::湿狗粮": {
+      "topic": "Dog food",
+      "english": "Wet Dog Food",
+      "chinese": "湿狗粮"
+    },
+    "Dry Dog Food::干狗粮": {
+      "topic": "Dog food",
+      "english": "Dry Dog Food",
+      "chinese": "干狗粮"
+    },
+    "Cat Litter::猫砂": {
+      "topic": "Litter box",
+      "english": "Cat Litter",
+      "chinese": "猫砂"
+    },
+    "Bird Seed::鸟食种子": {
+      "topic": "Bird food",
+      "english": "Bird Seed",
+      "chinese": "鸟食种子"
+    },
+    "Fish Food::鱼食": {
+      "topic": "Fish food",
+      "english": "Fish Food",
+      "chinese": "鱼食"
+    },
+    "Guinea Pig::豚鼠": {
+      "topic": "Guinea pig",
+      "english": "Guinea Pig",
+      "chinese": "豚鼠"
+    },
+    "Cat Litter Tray::猫砂盆": {
+      "topic": "Litter box",
+      "english": "Cat Litter Tray",
+      "chinese": "猫砂盆"
+    },
+    "Dog Collar::狗项圈": {
+      "topic": "Dog collar",
+      "english": "Dog Collar",
+      "chinese": "狗项圈"
+    },
+    "Pee Pads::宠物尿垫": {
+      "topic": "Puppy training pad",
+      "english": "Pee Pads",
+      "chinese": "宠物尿垫"
+    },
+    "Squeaker Toy::发声玩具": {
+      "topic": "Squeaky toy",
+      "english": "Squeaker Toy",
+      "chinese": "发声玩具"
+    }
+  },
+  "home-garden": {
+    "Air Freshener::空气清新剂": {
+      "topic": "Air freshener",
+      "english": "Air Freshener",
+      "chinese": "空气清新剂"
+    },
+    "Cockroach Baits::蟑螂诱饵": {
+      "topic": "Insecticide",
+      "english": "Cockroach Baits",
+      "chinese": "蟑螂诱饵"
+    },
+    "Insect Killer::杀虫剂": {
+      "topic": "Insecticide",
+      "english": "Insect Killer",
+      "chinese": "杀虫剂"
+    },
+    "Scented Oil Warmer::香薰油加热器": {
+      "topic": "Aroma lamp",
+      "english": "Scented Oil Warmer",
+      "chinese": "香薰油加热器"
+    },
+    "Batteries::电池": {
+      "topic": "Battery (electricity)",
+      "english": "Batteries",
+      "chinese": "电池"
+    },
+    "Scented Oils Refill::香薰油补充装": {
+      "topic": "Essential oil",
+      "english": "Scented Oils Refill",
+      "chinese": "香薰油补充装"
+    },
+    "Mosquito Repellent::驱蚊用品": {
+      "topic": "Insect repellent",
+      "english": "Mosquito Repellent",
+      "chinese": "驱蚊用品"
+    },
+    "Insect Repellent Spray::驱虫喷雾": {
+      "topic": "Insect repellent",
+      "english": "Insect Repellent Spray",
+      "chinese": "驱虫喷雾"
+    },
+    "Plate::盘子": {
+      "topic": "Plate (dishware)",
+      "english": "Plate",
+      "chinese": "盘子"
+    },
+    "Soy Wax Candle::大豆蜡烛": {
+      "topic": "Candle",
+      "english": "Soy Wax Candle",
+      "chinese": "大豆蜡烛"
+    },
+    "Mug::马克杯": {
+      "topic": "Mug",
+      "english": "Mug",
+      "chinese": "马克杯"
+    },
+    "Cutlery::餐具": {
+      "topic": "Cutlery",
+      "english": "Cutlery",
+      "chinese": "餐具"
+    },
+    "Bowl::碗": {
+      "topic": "Bowl",
+      "english": "Bowl",
+      "chinese": "碗"
+    },
+    "Control Bomb::杀虫烟雾剂": {
+      "topic": "Bug bomb",
+      "english": "Control Bomb",
+      "chinese": "杀虫烟雾剂"
+    },
+    "Scented Candle::香薰蜡烛": {
+      "topic": "Candle",
+      "english": "Scented Candle",
+      "chinese": "香薰蜡烛"
+    },
+    "waterproof Spray::防水喷雾": {
+      "topic": "Waterproofing spray",
+      "english": "waterproof Spray",
+      "chinese": "防水喷雾"
+    },
+    "Candle::蜡烛": {
+      "topic": "Candle",
+      "english": "Candle",
+      "chinese": "蜡烛"
+    },
+    "Teaspoons::茶匙": {
+      "topic": "Teaspoon",
+      "english": "Teaspoons",
+      "chinese": "茶匙"
+    },
+    "Knives::刀": {
+      "topic": "Kitchen knife",
+      "english": "Knives",
+      "chinese": "刀"
+    },
+    "Scissors::剪刀": {
+      "topic": "Scissors",
+      "english": "Scissors",
+      "chinese": "剪刀"
+    },
+    "Strainer::滤网": {
+      "topic": "Sieve",
+      "english": "Strainer",
+      "chinese": "滤网"
+    },
+    "Spatula::锅铲": {
+      "topic": "Spatula",
+      "english": "Spatula",
+      "chinese": "锅铲"
+    },
+    "Tongs::夹子": {
+      "topic": "Tongs",
+      "english": "Tongs",
+      "chinese": "夹子"
+    },
+    "Plates::盘子": {
+      "topic": "Plate (dishware)",
+      "english": "Plates",
+      "chinese": "盘子"
+    },
+    "Bowls::碗": {
+      "topic": "Bowl",
+      "english": "Bowls",
+      "chinese": "碗"
+    },
+    "Cups::杯子": {
+      "topic": "Cup",
+      "english": "Cups",
+      "chinese": "杯子"
+    },
+    "Water Bottle::水瓶": {
+      "topic": "Water bottle",
+      "english": "Water Bottle",
+      "chinese": "水瓶"
+    },
+    "Container::储物盒": {
+      "topic": "Food storage container",
+      "english": "Container",
+      "chinese": "储物盒"
+    },
+    "Light Globes::灯泡": {
+      "topic": "Incandescent light bulb",
+      "english": "Light Globes",
+      "chinese": "灯泡"
+    },
+    "Led::发光二极管": {
+      "topic": "Light-emitting diode",
+      "english": "Led",
+      "chinese": "发光二极管"
+    },
+    "Adaptor::转换插头": {
+      "topic": "AC adapter",
+      "english": "Adaptor",
+      "chinese": "转换插头"
+    },
+    "Usb::通用串行总线接口": {
+      "topic": "USB cable",
+      "english": "Usb",
+      "chinese": "通用串行总线接口"
+    },
+    "Cable::连接线": {
+      "topic": "USB cable",
+      "english": "Cable",
+      "chinese": "连接线"
+    },
+    "Lighter::点火器": {
+      "topic": "Lighter",
+      "english": "Lighter",
+      "chinese": "点火器"
+    },
+    "Matches::火柴": {
+      "topic": "Match",
+      "english": "Matches",
+      "chinese": "火柴"
+    },
+    "Candles::蜡烛": {
+      "topic": "Candle",
+      "english": "Candles",
+      "chinese": "蜡烛"
+    },
+    "Reed Diffuser::藤条香薰": {
+      "topic": "Reed diffuser",
+      "english": "Reed Diffuser",
+      "chinese": "藤条香薰"
+    },
+    "Mop::拖把": {
+      "topic": "Mop",
+      "english": "Mop",
+      "chinese": "拖把"
+    },
+    "Bucket::水桶": {
+      "topic": "Bucket",
+      "english": "Bucket",
+      "chinese": "水桶"
+    },
+    "Pens::笔": {
+      "topic": "Pen",
+      "english": "Pens",
+      "chinese": "笔"
+    },
+    "Pencils::铅笔": {
+      "topic": "Pencil",
+      "english": "Pencils",
+      "chinese": "铅笔"
+    },
+    "Markers::记号笔": {
+      "topic": "Marker pen",
+      "english": "Markers",
+      "chinese": "记号笔"
+    },
+    "Highlighters::荧光笔": {
+      "topic": "Highlighter",
+      "english": "Highlighters",
+      "chinese": "荧光笔"
+    },
+    "Notebook::笔记本": {
+      "topic": "Notebook",
+      "english": "Notebook",
+      "chinese": "笔记本"
+    },
+    "Sticky Notes::便利贴": {
+      "topic": "Sticky note",
+      "english": "Sticky Notes",
+      "chinese": "便利贴"
+    },
+    "Glue::胶水": {
+      "topic": "Adhesive",
+      "english": "Glue",
+      "chinese": "胶水"
+    },
+    "Stapler::订书机": {
+      "topic": "Stapler",
+      "english": "Stapler",
+      "chinese": "订书机"
+    },
+    "Padlock::挂锁": {
+      "topic": "Padlock",
+      "english": "Padlock",
+      "chinese": "挂锁"
+    },
+    "Socks::袜子": {
+      "topic": "Sock",
+      "english": "Socks",
+      "chinese": "袜子"
+    },
+    "Briefs::三角内裤": {
+      "topic": "Briefs",
+      "english": "Briefs",
+      "chinese": "三角内裤"
+    },
+    "Insoles::鞋垫": {
+      "topic": "Shoe insert",
+      "english": "Insoles",
+      "chinese": "鞋垫"
+    }
+  },
+  "tobacco": {}
+}

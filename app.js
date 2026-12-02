@@ -3,6 +3,7 @@ const $ = id => document.getElementById(id);
 const catalog = window.APP_CATALOG;
 const categories = catalog.categories.slice();
 const wordDictionary = catalog.wordDictionary || {};
+const wordImages = catalog.images || {};
 const guestStorageKey = "real-life-english-fruit-v1";
 let storageKey=guestStorageKey+(window.Cloud&&window.Cloud.userId()?":user:"+window.Cloud.userId():"");
 const speechVoiceKey="real-life-english-speech-voice-v1";
@@ -39,12 +40,13 @@ try {
 } catch {}
 function setCustomCategory(words) {
   const mapped = {};
-  for (const word of words) {
+  const illustrated = words.map(word => {
     const match = flatMap(categories.filter(c=>c.id!=="imported"),c=>c.words.map(w=>({category:c,word:w})))
       .find(x=>normalize(x.word.english)===normalize(word.english)&&x.word.chinese===word.chinese);
     if (match) mapped[word.english.toLowerCase()] = match.category.links[match.word.english.toLowerCase()];
-  }
-  const custom = {id:"imported",label:"导入词库",words,links:mapped};
+    return {...word,imageId:match?match.word.imageId:null};
+  });
+  const custom = {id:"imported",label:"导入词库",words:illustrated,links:mapped};
   const position = categories.findIndex(c=>c.id==="imported");
   if (position < 0) categories.push(custom); else categories[position]=custom;
 }
@@ -113,6 +115,31 @@ function renderCardWord(card){
     token.onclick=event=>{event.stopPropagation();openDictionary(part,card);};root.append(token);
   }
 }
+function createWordImage(card,compact){
+  const source=card&&wordImages[card.imageId];
+  if(!source)return null;
+  const figure=document.createElement("figure"),image=document.createElement("img"),credits=document.createElement("details"),summary=document.createElement("summary"),caption=document.createElement("p");
+  figure.className=compact?"word-picture compact-picture":"word-picture";
+  image.src=source.file;image.alt=card.english+" 的参考图片："+source.title.replace(/^File:/,"");
+  image.loading=compact?"lazy":"eager";image.decoding="async";
+  image.onerror=()=>{image.hidden=true;caption.textContent="图片暂不可用。";};
+  summary.textContent=compact?"来源与许可":"图片来源与许可";credits.append(summary);
+  caption.textContent="参考图："+source.title.replace(/^File:/,"")+"。署名："+(source.attribution||source.author)+"。";
+  const origin=document.createElement("a"),license=document.createElement("a"),changes=document.createElement("p");
+  origin.textContent=(source.provider||"Wikimedia Commons")+" 原图";origin.href=source.source_url;
+  license.textContent=source.license;license.href=source.license_url;
+  for(const link of [origin,license]){link.target="_blank";link.rel="noopener noreferrer";}
+  changes.textContent=source.changes;
+  credits.append(caption);credits.append(origin);credits.append(document.createTextNode(" · "));credits.append(license);credits.append(changes);
+  credits.onclick=event=>event.stopPropagation();credits.onkeydown=event=>event.stopPropagation();
+  figure.append(image);figure.append(credits);
+  if(source.display_note){const note=document.createElement("figcaption");note.className="picture-note";note.textContent=source.display_note;figure.append(note);}
+  if(source.license==="GFDL 1.2"){
+    const notice=document.createElement("p"),link=document.createElement("a");notice.className="picture-note";notice.textContent=source.author+" · ";
+    link.textContent=source.license;link.href=source.license_url;link.target="_blank";link.rel="noopener noreferrer";notice.append(link);notice.onclick=event=>event.stopPropagation();figure.append(notice);
+  }
+  return figure;
+}
 window.refreshProfile=()=>{
   const all=deduplicate(cards),known=all.filter(c=>marks[c.key]==="known").length;
   $("profile-progress").textContent="已掌握 "+known+" / "+all.length+" 个词（全部分类）";
@@ -133,6 +160,8 @@ function render() {
   $("position").textContent=c?(mode==="review"?"待记复习":"学习未掌握")+" · "+(index+1)+" / "+deck.length:"当前没有待学词卡";
   $("label").textContent=flipped?"中文释义":"ENGLISH";
   renderCardWord(c);
+  const picture=$("card-picture");picture.textContent="";
+  const figure=createWordImage(c,false);picture.hidden=!figure;if(figure)picture.append(figure);
   const productLink=$("product-link");productLink.hidden=!c||!c.productUrl;
   if(c&&c.productUrl)productLink.href=c.productUrl;else productLink.removeAttribute("href");
   if(c&&!flipped&&autoSpeak&&lastAutoSpokenKey!==c.key){lastAutoSpokenKey=c.key;speakText(c.english,false);}
@@ -170,7 +199,12 @@ function renderVocabularyList(){
     if(!words.length)continue;shown+=words.length;
     const group=document.createElement("details"),summary=document.createElement("summary"),list=document.createElement("ul");
     group.className="category-group";group.open=!!q;summary.textContent=category.label+" · "+words.length;group.append(summary);
-    for(const card of words){const row=document.createElement("li"),english=document.createElement("span"),chinese=document.createElement("span");row.className="vocabulary-row";english.textContent=card.english;chinese.textContent=card.chinese+(marks[card.key]==="known"?" · 已学":" · 未学");row.append(english);row.append(chinese);list.append(row);}
+    for(const card of words){
+      const row=document.createElement("li"),text=document.createElement("div"),english=document.createElement("span"),chinese=document.createElement("span");
+      row.className="vocabulary-row";text.className="vocabulary-text";english.textContent=card.english;chinese.textContent=card.chinese+(marks[card.key]==="known"?" · 已学":" · 未学");
+      const figure=createWordImage(card,true);if(figure)row.append(figure);
+      text.append(english);text.append(chinese);row.append(text);list.append(row);
+    }
     group.append(list);groups.append(group);
   }
   $("vocabulary-summary").textContent="共 "+shown+" 个词条";

@@ -55,14 +55,15 @@ public class MainActivity extends Activity {
                     return new WebResourceResponse("text/plain", "UTF-8", new ByteArrayInputStream(new byte[0]));
                 }
                 String asset = path.substring(8);
-                String mime = asset.endsWith(".jpg") ? "image/jpeg" : asset.endsWith(".js") ? "application/javascript" : asset.endsWith(".json") ? "application/json" : "text/html";
+                String mime = asset.endsWith(".jpg") ? "image/jpeg" : asset.endsWith(".png") ? "image/png" : asset.endsWith(".js") ? "application/javascript" : asset.endsWith(".json") ? "application/json" : "text/html";
                 try { return new WebResourceResponse(mime, "UTF-8", getAssets().open(asset)); }
                 catch (IOException error) { return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found", null, new ByteArrayInputStream(new byte[0])); }
             }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
                 if (HOST.equals(uri.getHost())) return false;
-                if (request.isForMainFrame() && NetworkPolicy.allowsExternalColes(uri.getScheme(), uri.getHost(), uri.getPort())) {
+                if (request.isForMainFrame() && (NetworkPolicy.allowsExternalColes(uri.getScheme(), uri.getHost(), uri.getPort())
+                        || NetworkPolicy.allowsImageSource(uri.getScheme(), uri.getHost(), uri.getPort(), uri.getPath()))) {
                     try { startActivity(new Intent(Intent.ACTION_VIEW, uri)); }
                     catch (android.content.ActivityNotFoundException ignored) {}
                 }

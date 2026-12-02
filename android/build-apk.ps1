@@ -17,9 +17,11 @@ foreach ($scriptPath in @('bootstrap.js','data/app/catalog.js','cloud.js','app.j
 }
 [IO.File]::WriteAllText((Join-Path $assetsDir 'index.html'), $html, (New-Object Text.UTF8Encoding($false)))
 [IO.File]::WriteAllText((Join-Path $PSScriptRoot 'app\build\apk-startup-test.html'), $html, (New-Object Text.UTF8Encoding($false)))
+[IO.File]::WriteAllText((Join-Path $PSScriptRoot 'app\build\apk-assets-path.txt'), (Join-Path $assetsDir 'index.html'), (New-Object Text.UTF8Encoding($false)))
 $assetData = Join-Path $assetsDir 'data'
 New-Item -ItemType Directory -Path $assetData -Force | Out-Null
 Copy-Item -LiteralPath (Join-Path $projectDir 'data\app\catalog.js') -Destination (Join-Path $assetData 'catalog.js')
+Copy-Item -LiteralPath (Join-Path $projectDir 'images') -Destination (Join-Path $assetsDir 'images') -Recurse
 $toolsDir = Join-Path $SdkPath "build-tools\$BuildToolsVersion"
 $platformJar = Join-Path $SdkPath 'platforms\android-35\android.jar'
 $buildDir = Join-Path $PSScriptRoot 'app\build\manual'

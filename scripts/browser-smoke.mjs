@@ -35,7 +35,8 @@ try {
     await send('Page.addScriptToEvaluateOnNewDocument',{source:'window.AndroidApp={checkUpdates:function(){}};'},sessionId);
   }
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true},sessionId);
-  await send('Page.navigate',{url:pathToFileURL(process.env.APP_TEST_HTML||(process.argv.includes('--apk')?path.join(root,'android/app/build/apk-startup-test.html'):path.join(root,'index.html'))).href},sessionId);
+  const apkEntry=process.argv.includes('--apk')?(await fs.readFile(path.join(root,'android/app/build/apk-assets-path.txt'),'utf8')).trim():null;
+  await send('Page.navigate',{url:pathToFileURL(process.env.APP_TEST_HTML||apkEntry||path.join(root,'index.html')).href},sessionId);
   async function evaluate(expression){const result=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true},sessionId);if(result.exceptionDetails)throw Error(JSON.stringify(result.exceptionDetails));return result.result.value;}
   const deadline=Date.now()+10000;
   while(!events.some(e=>e.sessionId===sessionId&&e.method==='Page.loadEventFired')){
@@ -44,8 +45,13 @@ try {
   }
   async function waitCard(){await evaluate('new Promise(function(resolve,reject){var end=Date.now()+8000;var timer=setInterval(function(){if(document.getElementById("word").textContent){clearInterval(timer);resolve(true);}else if(Date.now()>end){clearInterval(timer);reject(Error("Card load timeout"));}},20);})');}
   await waitCard();
+  await evaluate('new Promise(function(resolve,reject){var image=document.querySelector("#card-picture img");if(!image)return reject(Error("Missing card image"));if(image.complete)return image.naturalWidth?resolve(true):reject(Error("Broken card image"));image.addEventListener("load",function(){resolve(true);},{once:true});image.addEventListener("error",function(){reject(Error("Broken card image"));},{once:true});})');
   const first=await evaluate('({ready:window.APP_READY,options:document.getElementById("category").options.length,count:document.getElementById("count").textContent,width:innerWidth,scroll:document.documentElement.scrollWidth,link:document.getElementById("product-link").href,card:document.getElementById("card").getBoundingClientRect().height})');
   if(!first.ready)throw Error('Application did not initialize');
+  const wordBeforeCredit=await evaluate('document.getElementById("word").textContent');
+  await evaluate('document.querySelector("#card-picture summary").click()');
+  if(await evaluate('document.getElementById("word").textContent')!==wordBeforeCredit)throw Error('Image credit toggled the flashcard');
+  await evaluate('document.querySelector("#card-picture details").open=false');
   if(first.options!==19||first.scroll>first.width)throw Error('Mobile layout or catalog mismatch: '+JSON.stringify(first));
   const screenshot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},sessionId);
   await fs.writeFile(path.join(output,'mobile-smoke.png'),Buffer.from(screenshot.data,'base64'));
@@ -59,6 +65,12 @@ try {
   const profileShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},sessionId);
   await fs.writeFile(path.join(output,'profile-smoke.png'),Buffer.from(profileShot.data,'base64'));
   await evaluate('document.getElementById("tab-words").click()');
+  const pictures=await evaluate('({rows:document.querySelectorAll(".vocabulary-row").length,images:document.querySelectorAll(".vocabulary-row img").length,credits:document.querySelectorAll(".vocabulary-row .word-picture details").length})');
+  if(pictures.rows!==pictures.images||pictures.rows!==pictures.credits)throw Error('Vocabulary image/credit coverage failed: '+JSON.stringify(pictures));
+  await evaluate('document.querySelector(".category-group").open=true');
+  await evaluate('document.querySelector(".category-group img").decode()');
+  const wordShot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},sessionId);
+  await fs.writeFile(path.join(output,'vocabulary-images-smoke.png'),Buffer.from(wordShot.data,'base64'));
   const vocabulary=await evaluate('({hidden:document.getElementById("words-panel").hidden,groups:document.querySelectorAll(".category-group").length,summary:document.getElementById("vocabulary-summary").textContent})');
   if(vocabulary.hidden||vocabulary.groups<1||!vocabulary.summary.includes('个词条'))throw Error('Vocabulary navigation failed');
   await evaluate('document.getElementById("tab-study").click();document.querySelector(".word-token").click()');

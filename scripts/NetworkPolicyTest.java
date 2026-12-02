@@ -17,6 +17,12 @@ public class NetworkPolicyTest {
         check(!NetworkPolicy.allowsExternalColes("http", "www.coles.com.au", -1));
         check(!NetworkPolicy.allowsExternalColes("https", "coles.com.au.evil.test", -1));
         check(!NetworkPolicy.allowsExternalColes("https", "www.coles.com.au", 444));
+        check(NetworkPolicy.allowsImageSource("https", "commons.wikimedia.org", -1, "/wiki/File:Apple.jpg"));
+        check(NetworkPolicy.allowsImageSource("https", "creativecommons.org", 443, "/licenses/by-sa/4.0/"));
+        check(!NetworkPolicy.allowsImageSource("http", "commons.wikimedia.org", -1, "/wiki/File:Apple.jpg"));
+        check(!NetworkPolicy.allowsImageSource("https", "commons.wikimedia.org.evil.test", -1, "/wiki/File:Apple.jpg"));
+        check(!NetworkPolicy.allowsImageSource("https", "commons.wikimedia.org", -1, "/wiki/Main_Page"));
+        check(!NetworkPolicy.allowsImageSource("https", "creativecommons.org", 444, "/licenses/by/4.0/"));
         System.out.println("Cloud API and external Coles HTTPS allowlists: OK");
     }
 }
