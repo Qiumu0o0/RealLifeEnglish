@@ -160,7 +160,8 @@ embeddedImages.context.window.APP_IMAGE_DATA=Object.fromEntries(Object.values(ca
 embeddedImages.choose('meat-seafood');
 const embeddedFigure=embeddedImages.get('card-picture').children[0];
 assert.equal(embeddedFigure.children[0].src,'data:image/jpeg;base64,TEST');
-assert(embeddedFigure.children[1].textContent.includes('384px'));
+assert(!embeddedFigure.children[1].textContent.includes('384px'));
+assert(!embeddedFigure.children[1].textContent.includes('Wikimedia-generated'));
 embeddedFigure.children[0].onerror();assert(embeddedFigure.children[0].hidden);
 assert(embeddedFigure.children[1].textContent.includes('署名'));
 embeddedImages.context.window.refreshVocabularyList();

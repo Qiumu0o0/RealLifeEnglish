@@ -131,13 +131,12 @@ function createWordImage(card,compact){
   // APK builds embed every local thumbnail, matching the earlier Coles image pipeline.
   image.src=embedded||source.file;
   summary.textContent=compact?"来源与许可":"图片来源与许可";credits.append(summary);
-  caption.textContent="参考图："+source.title.replace(/^File:/,"")+"。署名："+(source.attribution||source.author)+"。";
-  const origin=document.createElement("a"),license=document.createElement("a"),changes=document.createElement("p");
+  caption.textContent="署名："+(source.attribution||source.author);
+  const origin=document.createElement("a"),license=document.createElement("a");
   origin.textContent=(source.provider||"Wikimedia Commons")+" 原图";origin.href=source.source_url;
   license.textContent=source.license;license.href=source.license_url;
   for(const link of [origin,license]){link.target="_blank";link.rel="noopener noreferrer";}
-  changes.textContent=source.changes+(embedded?" App 显示副本：按方向校正，等比缩小至最长边 384px，透明背景转为白色，转存 JPEG。":"");
-  credits.append(caption);credits.append(origin);credits.append(document.createTextNode(" · "));credits.append(license);credits.append(changes);
+  credits.append(caption);credits.append(origin);credits.append(document.createTextNode(" · "));credits.append(license);
   credits.onclick=event=>event.stopPropagation();credits.onkeydown=event=>event.stopPropagation();
   figure.append(image);figure.append(credits);figure.append(imageStatus);
   if(source.display_note){const note=document.createElement("figcaption");note.className="picture-note";note.textContent=source.display_note;figure.append(note);}
